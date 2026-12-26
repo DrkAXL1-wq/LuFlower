@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Lucero</title>
+<meta name="claude:search" content="Un ramo de flores en 3D hecho con código: lirios, rosas y gerberas rosas envueltos en papel, que un colibrí arma soltando partículas, con efecto de mosaico, el nombre Lucero, un te amo y una canción. Se toca para abrir y se gira con el dedo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600&display=swap">
+<style>
+@font-face{font-family:'Oleo Script';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAADFQAA8AAAAAbsgAADD1AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbiz4cGAZgAIEUEQgKgb5kgZJKC4MmAAE2AiQDhkgEIAWDaAcgDAcbAlazoo7UXoqk+q8SeDJejTeTjAiEocQzlWnb2n4tFRbLQZ/+j+/eLrfWCUIjJJkdgm12gIWoSKRIpdAqYRDSYgMiGKBi9ezp5uYqnLrNtYusd/v99r/4jG1f+8yZLNVXxIHAcgYxXoN4dY5/yxP9vfCe3fue+K/AX6wk46VRAhKwTIQz3ikeoIBUa8XyN8EH+v/vU9XfTfpM0kEsSFAELKKwVIkUVUi6VMqlze7YghyGZnKghCn9lTaT9zfz/IfGohKzAOxSB0tTpUOq390LGzmPr5a/PnUzIA008ISycEx87J7Db431/+v0XXXzCQtAWzusgMPYtctiv2c70ZMVO9gjKZ9Cx3LQVois2DqyE/uk+v/4E0ydGOwknwinArBLODFMU7eZcAQatuUPe9eqDCf4TN95D6HDmlowsUvt3aY7p6wgygzgQOy9egQAAUAcAA4KYplHzcwBEIsqBeTDt7tbQYwIAIA4wX/wfucZM3itTzBQSMf0TDPaTxX5PXqH78BddNtu4626hTf7+v16cX18DV2eK+eiXtgrCnb3XD1bztTJOcIjPHHQ//u0r/d293Zjx6uuosRCIS/yfo4nHH24oScB/OkbTz0GIYeCgYWDR0BEQsbExsEjkkJMSkZOQUklVTo1DS0dI5McZhZWdrlc8uQrUMzNw8vHL6TadhEweLB4cHhcHCHQosFYSAfatFpEYqLSoNIhKYHkl6QUjiR+LZ26hg8d5OQMUSjhAyP6/lQ+kRkbwZmMCcuKrFAijxhehivFQijeMkWDFj9TAiTkQmxYfCQyWApYmjWsWAoRxKDdRvSI5L1B6bbiQ1K2gx9drAQWSZAokIo3KdnNs41XJN82flgBVBEQCzCR+BD5IUcMfMCaseLrrD7uQIcFPpCAJcSKqgXtGkSuRCIPVDERhC95eAwEMaReesQCqQzSu6mJ2XAsThs6H1bBRoUo3NagGMACVqAoE1YkicDUtGgVSsRyz4IpEc+H9lO3aAmtILZYxQGkNA4UfY258iIhFo2va8mWPbaJGjcSE5FIDDGcAoSRZMHErzYInQRlRYuHVbAgRjAxMoXBgI4UURCwMBhgcDnKKtKRYHmgAgQIAIA0nWqIWrWAnFIkxwbOBfJnKJiqcKYSe1TPFN6FfLSfQS4nBGKE4ZhUGog5BLko4wY68CsnokpfBCkaKEBDAOGUsjBXku2g2kAzk26r/BtTwBlCdamEHN0aUHeREsAhBlU7ZiYc6Tapc6XPoGZEjUhay0WIh7shERW1Cw8cTChhgMJRQS2WZgUdS0SBEBgo4eD4mDhwadFLlG2kArhULCkgOSwHS+fDaARi4QIldIB7LQ/tFRKfrySsGBXkyFAIMAjjcjQILWri0TQfI/Fcr0XEL1GzkQ4WPRB8esx+AhCR20DhEIT6sjBENKS5gupTO+FggUoTzh3QKw1nWkjOGCUSNioB345VjUqKPQqAzlrwsdvwXYQ1GnpZWBFAP2kpAJzQAfIGReCc2vHELMuk/aPOLkBHf3D4vHi1GID9ksEHwAQAAOSbzgGAjg1QgGVhwUDgDhFGGYpvzFuc+V5GnuLO9f1++ABLJ9OpdCZdSz+8lwzoHalWRQdg6EQ6JUpTct/v+tas7f8pAld/7ZTzFs3JiAKIgxQCsp8AeMwByKcj9XHb5D+TeD+jWNjILPQHiRRfHqihEKAsDNX0Hh0tMCSfUFLc1gpaDwiCPJvo2sTJPWIWvHZpTEWriLog3A6MABNh/AERsgwwdEVQQc5j4A0hBpjptRvgaGBG8QB29NDo9yVQwGn9j9VOPRMg1vn15fJ/tHT70hbrt21UW2mKs9aeAQtNpEd8cETJur7KHh/1Htpt+N5Ecu1FejuaYp/elwe1lCiFVODMlKWrVUWlUTcPj8V/z1kSbMZjjS5WT9uiup0WgZt+n/B1ODwmQAdcDTMIAwCNI7U3s0fICZY56U+UdKekn2kEIlwER6QRpRXaXM232bC7nXfUh0ewgQPyF5ctFUFDOYrRK50gs2Wzd7x696BK86MCm8CsuTRwxL/y36xaKihHmXiuxLF59tZTSV+7dFZZYgzFVGoFfEgCSiIVTeRobWahwpIu5PdbehPiMTMlst9XBphFoW53XT7Wa+JBvyg1TagYmg7SdL82BLS9kMjTeuqTaYrSj3RYMN01bAiiDuUgoF88XYSOQbhAyCjPEALVbmxn+c2OD/ffoTQ7HoTIxYMRl7yLoC+bskEBbIypQ9zzzLPY9ZF9x5TeLUbmzDsdD+lOduWhIVh6yz0hiSoa4ul0Rf7x/7sCAFSp/odiRt9Tx5Ej13YFALC/BEE1SvL3sOTPtXYrc9Dk9tK49TQQ9RbWKuGeRO0a4o3VVy7Yi98WD6m+ZlmZ61Vey4NyUTSjKWekEKIMwm3uzkw98ppxI96nzbuAKL2WJ9OTD92e3Nh2Sct9TKZ1PD0vfAWi/BmvZs4Q9RW5IplakHhsSvkm6nxT61WjG9qtP+MfafDLRUt/VJk2RNuKNRq08rpiWBSgY3rQuEyISWSImneowSKAroDu41jrSDzGZfDLolpr4xsqvaN6y4krPxfsPACRRz7tfkcjnqWJgjD82iaydt7tnlrw+7kOwkPJKA4oz/OvgvI6k84bal1oOo4KGQ08Bcylera1D5rm9t60qNCHmLq1Mev5V1lascUekY7aO8cISwyq2DljmxAdd1WBc7s+Eixz5MMCIDyprWAf1M29n9U2cujn+sigqwR+q9hYtetSpvIte8blkVjDWQxNDilgO1S3p35almnvwtdNENXLM6WLqu6coeP8NkGOCU+nvuSZIdRboF9sZlAyUmBr2jCEmXbEmr5vSgcSwp5FuayK3KWabysu/lNCiVlOUjeOq6+bIcqKZkvQxRQsnhlrwhbV75uDpw0uQ18Wgff/jKaac0ceHDC+fSYpoumJr8gFOPDPjjYaRoDuq7JHAjnP1UHpnkQ69h+D8nrFYLGlUDcQ1QJ9i7dhuOIGSq8h6K1VuDrEy9OVjp61sDbzMWWC59RRLPOsHPH7g0jttOvaOaldVntRxVMug1OqAzjKGuUDNqCcbaL8siwX0Nw8Um3o2umEigCbNES+dUe33pANPZaNxTqydkW38hr4FBamEd6Tgl0YUMe3KbW6iFhY4Vs+4VypDM/RlNcHlLNuSuQH9O/4Jl+F+22/sDQZDdObi7saj/VswpCt48OiQBzlG2N3dHQs4GsYw8ISylxcBvWbujibv/Yj3coGL2vRwPjAFFGvmdhFxs7tUskRaaq5BfDXjyRnFc+KpxYmjm08RTNQ8WlRwsmKtxeBw0wg6hHPV5AdOmyIUr/Nh0VBxUoMXioqr+XZ9Ec6uMHRNKHjTE2eF4mKUeY0codCFPOxPpoC5XgOgQHl+e0/937XJTQvoHP4GqSCCfC8gKTlw/jTT1gBUi0WL1osqZxRr4yxkmzwSzhHingmeinzhlHrXasu5N6EFfHF/45h2D6w3WWfmtR4MIDczDYwRFL5wdgeDnvNuDqLuhSMCPZD5ZEh3O5nUbtUW/nWPvh/mrGcHumVjzHIuMhFTOiN4CXU7sux9KD/46mix6T7RIkEKD9X8BV8Ptc+XVvFVhgn2kSWMQgvLezfoQP6xdmqKS+WKxnFQf16tmxelaGG+Hs1tGtIikwr1plLlFVnWgRLnDdkLUXkzjhuDBxPPnGul7NDTaZXX+IA4rS+3xhTDyCff8SnvfHtrIUUHnY/kN+b1a8Cc5uH56O5ak8VQT3yHGA5ol5D7jkLvUHkS+02/nVwdrhxDHm2FlB7ZjSIspQ5ls08UioYlAAcoTF0E/5zV3kkFZhT61WIyD2iDvtGPBnciYlrth1K7IpLdWsf2MKOhlNEOTNVe4nsLNV2GAK5EkA19K90ffzuKvmkXzqx2izV9nTl795JFdxKr8XgaBkxhMkJdchhl8kL5SC9YLtUBr8qfP3abvIc/EcQ9MX2AhB1IGhNV9+ope2/G9Zx5Bk1V31uSLD7Ed1+HEjGHFf5KqTpd1QEwgHHnPTYfl5vXp3REkRToFANxMLEI0iEpVGmqx0cHTcxJuXMVYPgoXXsDw7DcxGX6p14vFn6Uqvb7HQa2eAqYUkHSk23vRgiZyMySPEgvpzXDwW8QsUJxVZQDg6gzA6laQEMrKURuRHf4QkFgg7I8R19PwTGcN0V9ZZp8PGm5DFsHRiVQ0wd/kcQWtc7YV3iNT0dd+iwd08+1nfFA1s5rdMazUxbKOLH7v2L6R8qMXjguSyOdrUOyvPMa/f93ts+MBL/Fq5sVY2NS6z254lEmtSOvRKpXvvt+2FfbakwGEWPX+4QyTE5vNqGhzolbttKsnbm69LuE9e6rPS+imIkjs/QtZg0qHwFYJnJATFKSleaX3oUDEjo1qCA5htijyCZb2vYAHgDvuUOBvchzwtn6hHsmyY7lSr4ih1qQdXlIABGZXFQLGzGGl+ytSlHMjP+mYbrsvGxC83VGw89OaUKoiebdOCcoPpYcwHUPYmhiQ4HiM+aSqsgGBWIstcAOMw2k+VorlAqSmODJ/sl4MS5HGmwJm682iwXcs6iZWljCSHTIjk2irIqz0wGDZXkQGTgB3XcnKtuvSZzYJWp38aQey0jvRby9HylPWsFR63R4JUjFcDcJM0xYJaYeNYyBbYPY2/LjGMoj6cEdUwxYev4vqLUW62dEAf5TfVItssm+pirV87I4GjCkajtsCKqABA499LkvABRkV6KRsMTdOcylHFiZ0Mutc7+0ecuk8/fGbQFqOO1ehYxOP7y6raAHFmOxWrThVVcnbajY9Ue8Y0NKk9NBF5Aql3d2gn/uCYeqHX5+KQst+Z1FAwbSMbTywAbM9QhftvsRfk4153MvebJkLuT7jVfo8qXOwdhmgv4PLJGTWscDfbNMClebO5a3da6xvlEJCODlCNfQX5RHnz0zMbKtfqnd3RfdtGapZNLPavsgmhze1aLEdWQWfBvq+ObvgKZWu7dSCpB9WPpoQzSBc8/cjSyh3fdSrqIXLvRVInxFq6S6r/E8RY7kfzyc/ymJQQd9qfppy7/0afIp/NDyhD22qRGhFjUaCNL7enK/Kj0vJYh4mXpgoo3brdkF+VMacE/0lswRE86PV0xu7cu7+s1sath5s9VA1/IOD3Zk0oVI+tVY4SbsTHfxN95f44fuL+GfwHhfoDSSxT9JzV6q3OMRBLfVwB1ImKBRaPw7HkPtLl294sZTxqXifklGRz80hnzy79JShLJQeCOI1um57aH51Pj+3aJzJxGPvQTCK9xBnQWS7xL92dk8MvsttoT4F6OzJ3Wi3JGzSWNicQmKh/n+07e4UUgqTz/bvh1eUNXrKBUTUcXkVuZV27pvNUJey9P2+3YgPQK6r5wCHlJLh+qycbvmHKKFIxrSHRsswPI0xfsGsnR86KvBk1ZvnadWM4Q7bBxMKSdDl8eFudgbOYhDIuokWEC0VQ+KLHiGj/WDhbUui3+/IOheAEpbdTCj2Ot2vX18vweiNOzVwNbzFrkH81/dr140HOehBfM76Wq/JTXkLg2cus9HezMbRKSs6VH9bh1VXWoGWlh643WO3zYEOz7FzpX37tSgVVARUaKPklZCwsle+H9X3rok4ZMyXxXsJ5cxjJTGP9oULuGeCpXd8zEJ6+4itl/sRHLd1E4uLL9kXbtNs/B309dmD8yti2PcXy9Vo6sxP+jdpu7vUNn4FrqAkPKI6opmJ1p+eDzcAqX/Vc/Zv8CBu5k8aD3SD7WD8UDryCm9awpidDTlbyjo6Lad5uoDl/KEFtU83YdjMuagMh58OXU0fGyKRsoGfM7d8dTEXDGIIDxLIbUgOWP+Eaj520BiVvmzr0CbNOQAfqDRE+mVoioZq0UL9nAqtQ3PLK2t993Z0NY5o9ER5Htz/NR1OckgqnP1M36vPcgK55blBL/Ezbc8ZwsXVEahdJu8YNPCXYinA2joprAN4VSQVkn9yA1NOnbAxSvIQN70FG1p1UPagWFlFXpDA067F4Vd2aftPlaPbNzf5RiLn7FGMvEpvxnWz02BaJZPvnRyfvCNSWWdhIZhkptJk1SUgZDTmHKELnKT6laNjy5+mTA/ycVdXG3rElDBLKLw4kSAkaxvKB8JR/VaP54NrDFJx8256mUs+zJxZXGjbKxEwWlUrfyYpi4GcnIENVFM29Oi83iqth66Kabx/HvLb+3MPCz1NWoOjju519XZzOkPFUIOKCfgCFrh366IDr669wFSLUk6uNiRhO6L2vd6lzRrtjsgOciYkvvWFb7wtH8zFHAd2X4RuFFGMEb+c6ay/GGq8Z6R6Px9jbcre21NbLrmOQpJY8nNORxR0ui8vib6pPK48qXJ3F7v3bdV8Wq8+NkvMCQ6JiA55yl1lamn3Pb2HY9HuPH7N0Kbeg1saphndAlPSnYgwX8Mzb6YQvLnDH5xddaXZunf2Mwl8kaouo2DXGBanSwAJzakBu9w+/3EnPLUOP3qc41GwWoyzUKXEKu8fskDsPTCfav5M5+Assn6dmQpvoIy8MVfOl8QKlDsUSzWRdEPXIXZRUwdfn9u22/5feA33/XuSbwu1TJxmLPcWomQGh/4GjgGK+T4VMmk3vm3hKsmPIyDVjmVjM82SMFOdSe9xrbz1FHRcB3m7BzYkvzNvNrcSme31iItuKUz7jGbHLFskwsH5xK6Gh2DyvZNcIboSVp3k+N92pqveP141C6WCJDUnNgiL8d9a6mJnztRVVZJ8Wf5uwf5rL26+H7JT7Ztxm2BdR5Q58ARd3ot9Hlr8gQQktgHSCLXIdNKH/WjJkBNWzMVeXUUTKgPOdmZK+qV2iiI0Myi/EmGM1V+26r53JGlXaZuO6nNNSDl477rwD5Qe673u8df8wetFfkmb5RK0m/Lo/0tDAK3gATH/i1ybqd0++jWetONdv3QcqrP+kQhVKYkyLXaxI9+scsoikrKcSMMzFUX3GjsrNEO+Pc5ts+BIwwMcrjoWo1fzpwAtJQkW8Xf6MBJn6hcsL2RhDeNiDibEqYnSItEBEl6Lq1Cqw8Ua8A75ywj9T7Y7xQK+8BKmiK9mdR3vKUFbJZixlqQVaXM5jVJ7EvLvPGFlI5D9CVxxB0R3/wqkI3P6tOrmduxdPkDQMr/gfyju6cvHpSidzhFc+3uvSt/UtDC+s+WDXFXzqo4i1N11tupR1QO0khZs34XwN/0OatOMZcOEEks6ZGcEfqwHsqCI5CsOakda9Yaq87ikkJDxYBT37ANejOfNxTnr/kelicv3Kh77QnR6I+VbDvdlblPFOdgszAvnHuPKb0LYHBX7ivTWL5xCpV4RuV+9wN/mYlbN+Lb7kbrm69Ji5gr53LvuMdKPftifg+37kT7Huv7V8aWW8bqF+9nUGFvSGMW/iHJO/dc0hKvP3Ef1jyhRSdTTtNXIDp7WX+gkvbzM3nvZu8vfPzyaSR38jwIAlhUnf3v5lNnkq9v1h130Ps1IHUL8fzRYlTmzSKyTFxyrqdTj04vCHD4POu9UhScsbzUvlCFwEoftS2ONOrQAniddec+37uq2DFKxtaD84pUBPjh08QQPjuGmXHlYJAv9pZ0zzZ/fDWH7trGyYMP3Iydya/UdYipqe6f6AtI4HyqCh32h9pH6r+vCx4u7z8eKMzLnSwSPV5amzZHbAKz/CLcqU/hexSco6Vb82TJk6a1J03CkXXjNaUe5fJxtUN15qCNqW256kn6M2pp+kxXUpDfOjLr8Dnr5ysd49WVNqQNoTPa6nas6C9dH2uQfnqCXRRdFz4IFGsq1m8L7sj/ynTwjWzwzqjaPoS1QieLSB3rZGTlsenkgZqwhYMFDmEPP5RemihK34A+oUDXSc4u75DtO1vBbp2za6xPTvSDbCMF8DgaQTvXXwAN7wZIIiXLnzduzbq0sjSqANN7+ya6CpZXGAUSRQJnpcS+jtBkta6NZBbdGNkPf/Gxc/B+JDEsCCxwZNW3B68tGOq93v4lTnEVEm9wSz8CI1wf5hQgheU787auSRrpZTLqwcNUSR4AcEmHj8CbY2Buq8RDLo8aBFrSUJlb7zYFNxSn+M935UIniOKW92mup09+c1rxit21hhyilprZAaxj1++s/P0Vv5fBjZN6mgpNa9uFKfm7mUaNbHiUmBZb9RlzCfeWZgWCDe5m2ZW9f5I7LTPTY1WL7e14ABl5xLDSgWT32xoAKuj9Z7chzG/75tWkgwPt/z/vS7ivixT/dC6Vd9y7P9UUDidOl6bVV63UbGsNj0HKC8+L3veyNc0HNG3bv0BRJNjLfRnu+itv3nrM7ScokfbawZZaDrfamR7LAJ/dnZla5WTSrfsOabVr9EgbHqlbyZnH2BFF1G3LUlbVVIxVpi5oaVjjzE4c37roFXdNVpsyJat1KeE8nI9bR2LKg0hdlLvBAke18sONREca5SmXktXel5u5c/tMw3ZPt1wz1uIm77YbS/OIVns8llQEVeb30gtPj9OrRShPuqrV5YSBnJhGzHOyGnwEOzgxcLX21a3sFL0krzhaFbrADv06EqE5/h0rBxnrPwatCAK8pMmc1GPMlreyWq7dFC96DQ6+9et9pDfhsyJLi/KrVgxsLIcXcQ9GJsb4Go1lf1H020po3dXyGBR/AuAgWhePLOqw3N997xrQ85BDL+ONoWusmO13rtL7nXmFNu/HzJoZ0uTQRHCdIDZIzO33MsOXj7EnTuK0m/eMH9lS9797Svly9FGQeWO2FwiKbWoEmcVruu1HQTxcfNNBc5sd29zYcwwo80zUXNl2KXnyBoF5cQueO1zJI1uKGUt/+ZMv7nLZZReLPYLkPcPThcCyPVvI5UnGKpLrI0I5Foc79yizo2Z39rPd/3CPlmVYF+MKPVujynClh06iLcngKefaHJlMsqmM22VfSuw3sQ80xaOb/6ioVr36b3dc6NlFnrEI3wFtuVfUob7xMgxv6q8iVhogCfhTpIvtsf+j9SIyqAGuJEN3kQ8CQkOvV3yreQeJO/CEoym44EVZTt0CGPEbv0tkDK3g70lgI4NMv1hb+hEFi6edN+bFWKDX+dT4vH/ev0mj2J/fW1rhBXlnTmEebrjP6a2cTG4eftNSACCUxjTAWecXUvztaArG9KeKs7zOb9kkV9HrwqiciDC98hl4AXmr0DybGrrjTxsxsxhpQW78QOP4GaUzbYQM1VK9hIgFmaPb0hPd0YKE0Wz8wKGq8nB5OqEcVzaL2AhQbjDe1OXp0pIdzGRH/YdVb0MptaZQ6z6I3/2NfBUzdUkP272ZUgq9JXAHKdt+4ksfLaFNbv1F9DtLq5EFbYXlmisWb2eXAsZgfvAFjD4RcraoiIHUdXTQghnRbXC+5IC5UvyolPHFyR16ROKL4BJVEbbtzyUfWYL683NOBm011uWasrq8Qdd8egMW9BYImPO8zj4SjHDwF9D6cmOK74AFuUk+YaE0yXLJ71VPYu3/lg2t3+o3lIvlVuTzRkFSNrwkt0F3AwLkd21eBJkRFGu885k9ftJoeyWe+mopstH0j2nE3Pbm/x5/ZtnNrnVGSNldtkvvPQ/APQT4dFGSmYxC63O4cK/M5F9d6SpcUHu3YXJJ8EtDs8fAy/QB9zJNcb21zOI6Yc5Swh7a7pyJ/L77Ax6m24Yk5h0qsdrvJUcJLmR81kpj9x8+pfXKualJv6cIH03CN49W7ytraGo3Uz/3ecrXC703C3U8bTt5qC2V+xYUr4vYJXy/uf/994/32htyVW7lF3SDNYRcf7hQUM2GI8iFJefi/VElkMGrreBXi2cgMrGS3XoXMR1adWdpgtA3iv4Itk7v5AaW830e5IyQudcCfD71nKTV5DpGSgp1diyWtzFpSi9/5ezp5sFQ+4gWwEqRvjMP5Z6132wRVmJ2QCRV8nTkzRkqj/s2BJhaLT2CzyFCL3VoXDmPug5v3XBmMEFTiKMBUPIW3t/bxW8rvTiN648SHjR/BN7KjKK8vsusYfXD2AbFKkUtaa02rYFltPujPG1XP7LZndKiuwPO89sGXbyn+yurg8A3P4kbW5wePWM8/O3ryNw9xbW7kuv4AY+43Qk+fLCzkWfYehb5N5X3ko/KHQlPuXUkJtgKKCcNXlAwQMjqtCYmhc26hkhbNuf3X2sCn1Wm42djdFuWcF6spHe5tQkK1gyI4u+Qhyf+W8TkoV38W8kGNVRtt2Osi+YeK3Z+PnGkhSAia123y6SLXn0Lf34FxzHgqlNR9O9pVHpRRvfaSd4tIZ7gycJXm0ou/bHBLk5tEdMZH3HQhaBjxbBDVhL98O4zrz4KJQulxtPO4R0D2O1VRCFlQONH0IusyJaQcwrm5cdPjExjlIcnAOPFsL1WA/Bb6y3mfNMXSXfeL/pYo5tCf5QWUS1GTYCuY4DNUjBs3OSNzdsX6fcxWU1gB+Lk09aEcmoP0N8riE6L73f4C3q6DpUqQp0WG0eZgrlPS4V1sWY/xXv2/bvgeWUXfZ4fche+N68Ga9KVE0wG2n27k88eEwVucRHHUooE55vIyKZwnWDgNRLE7WoB63i5f9s7VZq86oqqrpXT3Q73RnlJxi5xFCCoxD0IbJoTmmvrcDf2zdbJX3G3u/AcwIkz1CwbJ+NG38E7dU/qkH7IbAC5pFUOO6v0UTTGMCcHppa1uYKGNUCmszJmLcw1pBO3BAL/xscdN+EO7FcdyD01lKNR4ciCVxQK6gNeqNi9mco304sx8I5I7SLyN2GKAXPYkvYMMvMgX4YeOor7JqpFacghbHrRUKjChCFZk6LzePpGpr0Ci2P81F2M/HVBBNt7fj+sOLbnLjv7bmJyE4Wu3clI+FIdAFq27P5L8+RfzejeXhg229RvOeWVf+aL9qvislEPW8WCAsDQsGsCIl7knLVGV1LLixKzpr3tZusrCK7q0CcQ35ejX91DEWq4RV955WdJHLWDtCzp37qrZQ6Py8j5d4BcZ94TeaDP1vkASXbgkybmaFZUcs/rWY9w5VkPI/+otPfaFZvIJtC5MIZgT3l9XzBoF4u9o6yacuo/xaM1Qmq5Nb4Lts/Q2IihnMh9QtXbmJjNELV8ydAJNXx3AWBmt1hfGE5qXQNO6fmriUuNm53OzhDsqb9T0EtXUpdP7FX41Fn0G+sKMo0i7ku0SF5TAbqnXqe0OPlCE7wkLh2yd2kkeqHi4VFojfoCahjdKSZsd70GUhFZan/4WKWLqXumphSl6VnCX93iQ4oo12oP8J8kbuUKzgkSkA/kSNzaGv1UHAJkecLlbUu2Nh4ax5OITRJ1pU9CTNj5/RxuIYF63Kvl0sZOcWvhUMoRqwRQm0GkE+GSnK7KhLHx6kn18y3/tdp8zxs3t4gOYFv91hJy5lJPIa5RpeMXB5ZzNgfAZ5/gojBqdlbKxtMBaUDQ7PetPESrGuAlh2+kW+kCmwc3honZZoWLTwNyX0KImPEOtnvDPTSpdSTK+4yMkzSzMgwqtR9Hl8MWYEKMhLdzgS7Iv44aBvP6izZHFJKM2y/vct2J2MS/hhWm1ep//HfRwczrZLyJmHaRup2Np1y7D3QFXRH8U42cOISgiP/Bnn+Co/8ynDHUxXHUhDnIFbRStvy4/RlAsAcUF1L0VDLMAPtjrQHGDIJtUWaYGJOOZ+0JYlVkdHwONRci0CY9VmRPLeyHMg64h4mfd+UlYsKr/ZQ96Qiiblll+wWTZLt6LX+GkPerlXDubVA1gz/AHe1UepE1xxzJ89qEvFwgNyZX97UgeEtcDGu6hKJzoqzNqs6yXbtWH9Iqhh0NTc5ldYtNp1LggP9vrj/C3rDorzjX5VDAswA/ldKRo3fwQindfVKLOgu2Pr1YYyZ3DIxQfQFJxbPyQJul3A9+PlUjB3hJt+iVuf+c1D5jdl/vpJ6yC6BpaqCIbruMPQQDYPWlNfQNCqqtJPy0DNTn5ihIFCRMV82o8HkufsRrMcL1u7LdIdIevhR1LEgs9sQ+bN0nsxi5sfK96b4Bp5cs5B+BR8thj4wOO0jenJHRIRuENkVt1Nb/VbdvkzWZ3yuqwgCLbzNPdHOznkxNFMa/ShhsTuesUMF4m5RDp1RHn4K2H3Y+Ub/7jBuTqha7Trbz7k9RVDIqXPU40g38glxP1n+wx8pyOl+0m6yteof5DoQdSsn4RITFzXf0wW3GngPUJVbjIH8uvaVlUg9zM5+gG0wwhw6X4i8Zo9+WNyak8aHV+6J9SylbvrsH1TL7m34T+y2yHxaNyd3mJlNjvjsbAmm3OCV042kgOzSSXNKsrEUF2tX4X+MH2K8JeZxNbHlyJV6cbQtEUx/9MqKqmdBX9sOx6WKzSMr3vM4iIxhe4pJ17looUlXYWtmEB3ef2YqJjWbwJ9v9mYbPFHS/F2zOrtZqQe6v7nsgQneD/kz5PPc2sTGXYg8+C5V5Arj0UQjJT+B1LiOlWLtId/T3DQ3jJAv2n8xQaLMykPrIlPQ1bfGpTxm1xIj9BXQvOFC5ak90FMnV1cu3QPKNmWpU2trczJrK4oLTSS1daytZHunlkixGjW2jrajqkdivlFruGkutqvz8gwYtW3RuHem1NJ8snTynyn+Hc36D+qfRe7h0ewzh2fMYTCKms7WOhbqJcvg517AG7Pehvk4KJrQZx4tUPdWMFeIhBR9SW/djbXrms2BrFTsxUKId/2te+pXXg/feDXjxmsZK6b3/jM5S9iw++WGneDbostFakNGVf2Yl+lu1f1P3siIjTn3GBiZ+hg2gdYSRsEvRJVQOk6Cc4MrVsoXjzh077pa9xJzFL672ynvPzQDE4s+TMpeEZlZCV583SGQdXDBtfsiCmDHlnCfXCxDGuzl+CaTJ80nybkeI3LGFX7OyxBPbYzwnU6JTfCDKleiyir+nn69t78+x7MkMk1XjPuXX/1536mtdhTkpeent+TbMWuTxI0csmgJsElWv5MRPTWTIZte+at+3cG8vO0c4+YtZivQlnIDvNkiSpwN+yP7BD/D6zL8ffV9s6LNovb76zpF2rjVLTF1oO5kgbDLIja2flCHKFKV2arTPGIBbk5n6+6MJjCzJ49HP4RuUiRmIzm7AuBeLSu//zUWZEA3VXn0DQBMzi7LH4Ri7lc2aiFqbNic9gaRRkVyoWqge9JMEadGRMUko+408oWmObskJwqGLhjXk8Are6kwm/qfAmh5Q+XaE1c3gtZsY7xhCd7bxViINJ3F1RRvUlEhDd5iwc64FprgVtTQ4t/h856Drp+28R+e/VqBRiaHz1t9QutZq6vovzPVIPlDcEqVHcHOz6fnqO71RgtN2e6sJ2CuIClQsTaBmNTQOZzprV4W1Jus2prmQZ8p2w4639Vxq6/eeN8FIxdCwtDMr6t/Ecz71IXrSNs0/+roLePupyvzEqeE2WY+wkfRF+JJdyJuS3xxb6FKK/pD9DMzPrAeraOu3Vgo0uVnzuzYmdQL1VXSblD7k+7ac9eNmM78+2jZ+8e/Djkw93p88lK71gzPHhyF9mTKIOtdf7KhmOS//xpH8Bevy5c8iUNiltF2WorEJVX4L0TUcNTsUJbjyR0T46CXRzxjcg5Vi+4XsUeP3aewnOye3MXPZh/xZtY3dNY0pzywxC+SvAF7EnV4svfan/hlFLxwQ3n80hbCEorMf6Mpfuzxt7dJ53+NkKwY9r3rXzJ7kpf1+Xveuy13vRccy2sYNTxVIpeHqg7evyv/Pi88oqbN6UrZmsidNFYpgm2sFjpGS5dUehrqUhHHS4nHmKLledOOgVu/vKwxwnpTJWHJ5zD6Oj5Kzo6uT+AaqefOzVz0vjpuSXhMJt1pRANOEJhg1g/PA7FdG3/03N4x7/agqz9DFYpEVnvurQlmVcgt8RaeqdWLLbHHAfILlxsasLGpHShNVrWzDQ30WC0jzQSWmw2NqFk6iP3CGVptGhqJSujD/TuatTJ5u80lLiqHqJLCsbPxu1iRmDzhYqQseMb5uSyHtkD3+/bDpz7oHImjizV7ylXuqvO8spTL2mWKI2fXHEIM/7I0W2cb09OWUlt7Vx/v7gZ2mXm8cNVe5Nvg9syXlm+bO6mPpsRf5r5zNNEsiDjiXXH3N7RRyzlQJ13fzp5BlBCTVIWVWKtoXZ/1YNYqs/t/wlKv3gu/jCJVbierP+hYslUqR6hV95EdKtdosR9bnnKgd4SV8Uw5ci30Ume1gbGy0ZHpaiRTg4P9/aR7g0PKeo906u7NvwfYrJi2ZJeRoR+bZD2ueDmj/OHGfX+9oOhpOUvuX6YJvMJJK1pX+PMD/n3zSMyAVL3+LX33iWun4y8aeMNOWX+QWygTKc9Aa/0jUynfaPHmTKY80EoYmjkGCAQTMe2LgV3E3Wf7tC6Kl3d9q0y0b9nCat9N08Rkr8V8drB91+bNdKRb++SdT1ZzbmdEkyKyrM0esGWTc8RXnNakJqHNrjlOg38CLSx1I9NL9Z1kMFVA68TzNU+Tk1IT5bx6TFP2WRaLuQfBrithHhkfXtRR9F2B/wdfyv/7pQXgeb4saPLqkzdsyRs0NI3widjd0t1hk683MOHTRrjwbdr/Q2/cP1E7j8SN0UQn39PFT4XxC2mS1jOk+LW8SxR8XtxCBY14pXhChod9HPyw+8Pgx+EF3F6cwCPAnbaX7wkfX0zNzB0uvP9o0KXxvY80MyNDKYVq6KuvXle8dn/gii2wrSTLKXMUuMfbNq+K95ICpfFkRu8GOupY0+OGFU4cCR/mb7bPJreoNW41d9K/1Nly/R+HLIHCPcnpxRwfnVrW4QwY0/k0mZVxbizWoMEvIucXH46VP20rDyIjCGiiIA9quaXxNI+6hpKYp9shqZRstNYzKiW/aU2+b9oIAjrPYr1Kk+LI9gvWEJ5Ze7MpLxmBQE0dM//SNO89yLi5L//YPa+gWyT68RrePcif8Bs+utWY+f+89TWZ3bdNOFHe7L9NRv3HPXDQvtfOsXzjSjnc4//0SlP32YUzdQTWdHQ3s/eDxEbqz859lUku6wjHMgv3JwWGr04TkqPo819rFTgxTOZycBx+RQTxQ2R+Uv1aKAgi4Vau0vtxE0T8CKnPNU0Qw9JvdXY1QSQk0fC5sgnid8nHGTB+mbFmxlYM7qO17+oh6g/ETU+vYoC+GH3gMgzG+o6cl8MJKoXtvlB7vC+C0sDFGd63+R0t4zNGl2J5I5QeFp/kv5R0lFzgdDIXg+81ErTZjJypXHgO3qd/4vq+XgVu/7fYTZJsnRy4KeD9Vd8T4dd2WMMb3u0drxF9kxP/PzEPddjHJnucewrDlpR7vfAi+HP3ukg+4Vi2tSrRFqJ6XYRiwc23axwlBfMbdtWqHiGb/Q5iTYT/FyqZyzCHtclxONFrG9xgWPS+9F/55d38H8j2S+BdZIf33hVddiwVt0d1tl6sGpT6h6Z0R2YsIm/z2KalB/3z76+wuw9EnK6DCgliUUw4OvVRUvO7w1b348P1jHwmrmbZcjJolGXDt4K/L0o+PqnKRBS4+zLzFSruC6SZ7ukUu3kE6N27Hx/wt0q6CzI+zG9odpRXzo3saA4lrfy7LKaJlipHGK3YYkm4c8/vllSqWwYmdK8Nzs52vQWL/e2VESi+1zC/TpaAjO+5nHaFAPgixfnLQaB52irn8iy/96ABs+39yf6XYpaSZAj0Y/ZS4y1/IU8HI8iz9U/2cG8fPGt3DRQXDtscvSVe8HB3c8Bg/9vl02BHVC1YGNtxupjI4xQgVSdyxMLMYk7voYlH2+u54VmaUJ63KSdza2rkKclv4v7KzSmpio0xa0zClPt82fbnbFlyG/jeflRh7PicKuYL/2Zu7MHOp5WS8S8QsK8AAO5/+6oQjvMl/irpg3MERAwogM6CL46K+TnVdpQWCI8dHufXLesuAHmOlWX8DUPlL6hThXvQNF7wZ1BuJsCyG6uJMr3UZR9lEvHTs6MNZFktuZglhbxKm9cXBiJrZ8d0X2ohgFMZQtyyVi4tV82cAVCUo1SZJj964lYvai9BjWQ9QAcw8BpJhzR1N0QaSHNm33clI8a9XM8zok+s9GySthJso1ZMcf6VUBR6bzDUz3E20rRrh15ThuaAZrnsDIDnIGTegW6YvEM2FyO5MYCU/bClSs5p2FjA8y8L9NIpGBGOKO8WWoB08FgVYuUqLIKX/zVKEHopbhYAkNexS00si0OI3YCY/XuRv9ByAIB8Jy9xoCXvoJQiRfHr4pn4bIctb2vPS2kEkAavJb+LLJv3kNGzTWoRICV3SJqn/8ya+90iL8VaubKKMDVErbeu9H0dkxYzawFYGDVLnFIqlHbwTIew3tZBnLRvaWDRAV4gQyAj1CwQcAGZPUsCZEFqXmJ/EBnCpcCAtgmEaSSlm47qhFfUdqQQbATVmSMCRsBEwO7fwBSyhaRMplw2phcLYEPwX+wZRAzIcTD6ZyiUlS/39LdczW3ZKs+7MiNWFrnaKOkLA2WNBrWNAfrcFoyfOWFpbQb3qwMfC4jE3geQTAD0vk8oWhkYyAUHALzt/PEQCLxdh0DF2HwIjFHpIRHo1IdEIqPSUWHTAZCvWa02xap1atCum5hRm2Y1PGp16tKgTSs6OQkZGQWRN/22DZ0upiP269ajm24HQesJCUZgFV//aTrjBgFn0kZM/zuhTj0Lmp9UC8gHloIuBEbSc9DKBVXHAet1oTCSmx1aSAbWaeiG06sLeUENmlEZAUeuV0Pg6tFlUIsUKM5TqyawYb50q2VaRLHwxpfGA/P91F5+TcH5fF6Sn12rAAAA) format('woff2')}
+/* Una sola escena nocturna: cielo de noche, rosas y un colibrí */
+:root{color-scheme:dark;--bg:#04050f;--ink:#ffe3ec;--rosa:#ff8fb3}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 17px/1.5 Nunito,system-ui,sans-serif;overflow:hidden}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#c:active{cursor:grabbing}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--rosa);outline-offset:-6px}
+#abrir{position:fixed;inset:0;width:100%;display:flex;align-items:flex-end;justify-content:center;padding:0 24px 17vh;font-size:20px;transition:opacity .9s}
+#abrir span{animation:late 2.4s ease-in-out infinite}
+#abrir.fuera{opacity:0;pointer-events:none}
+@keyframes late{50%{opacity:.45}}
+#son{position:fixed;right:10px;bottom:10px;width:48px;height:48px;padding:12px;opacity:0;transition:opacity 1s;color:var(--rosa)}
+#son.ver{opacity:.85}
+#son svg{width:100%;height:100%;display:block}
+#son .x{display:none}#son.mudo .x{display:inline}#son.mudo .o{display:none}
+@media (prefers-reduced-motion:reduce){#abrir span{animation:none}}
+</style>
+</head>
+<body>
+<h1>Lucero</h1>
+<canvas id="c" role="img" aria-label="Ramo de lirios, rosas y gerberas rosas que gira, armado por un colibrí; aparece el nombre Lucero y después te amo"></canvas>
+<button id="abrir"><span>Toca para abrir tu ramo</span></button>
+<button id="son" aria-label="Pausar o reanudar la canción"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="o" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M17 9.5l5 5M22 9.5l-5 5"/></svg></button>
+<audio id="cancion" src="cancion.mp3" loop preload="auto"></audio>
+
+<script>
+{
+// ---------- Ajustes fáciles de cambiar ----------
+const TEXTO_1 = 'Lucero', TEXTO_2 = 'te amo';   // el segundo lleva dos corazones
+const LIRIOS = 6, GERBERAS = 7, ROSAS = 9;
+const LISTON = [0x7d0f33, 0xd8456f];            // sombra y brillo del listón
+const T_NOMBRE = 17, T_AMO = 29.5, PASADA = 3.2;  // segundos: cuándo pasa el colibrí por el texto
+
+// ---------- Utilidades ----------
+const {sin,cos,PI,min,max,abs,sqrt,floor,exp,pow} = Math, TAU = PI*2, ORO = 2.39996;
+let semilla = 11;
+const rnd = () => { semilla = (Math.imul(semilla,1664525) + 1013904223) >>> 0; return semilla/4294967296; };
+const clamp = (x,a=0,b=1) => min(b,max(a,x));
+const ss = (a,b,x) => { const t = clamp((x-a)/(b-a)); return t*t*(3-2*t); };
+const mix = (a,b,t) => a+(b-a)*t;
+const mix3 = (a,b,t) => [mix(a[0],b[0],t),mix(a[1],b[1],t),mix(a[2],b[2],t)];
+const hex = h => [h>>16&255,h>>8&255,h&255].map(x => x/255);
+const cruz = (a,b) => [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const punto = (a,b) => a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const norm = a => { const l = sqrt(punto(a,a))||1; return [a[0]/l,a[1]/l,a[2]/l]; };
+const marco = (o,eje,giro=0) => {
+  const y = norm(eje), t = abs(y[1])>.95 ? [1,0,0] : [0,1,0];
+  const a = norm(cruz(t,y)), b = cruz(a,y), c = cos(giro), s = sin(giro);
+  return {o,y,x:a.map((v,i)=>v*c+b[i]*s),z:a.map((v,i)=>-v*s+b[i]*c)};
+};
+const lleva = (f,p) => [0,1,2].map(i => f.o[i]+f.x[i]*p[0]+f.y[i]*p[1]+f.z[i]*p[2]);
+const MUNDO = {o:[0,0,0],x:[1,0,0],y:[0,1,0],z:[0,0,1]};
+
+// ---------- Mallas hechas de partículas ----------
+// Cada cuadrito de la superficie es una partícula suelta: guarda su centro y cuándo la suelta el colibrí.
+const BYTES = 40;
+const nueva = cupo => { const b=new ArrayBuffer(cupo*BYTES); return {f:new Float32Array(b),i8:new Int8Array(b),u8:new Uint8Array(b),n:0,cupo}; };
+// op: nace, crece (retraso a lo largo del pétalo), azar, base+T (para mecerse), ao, dobla (acomodo entre flores)
+function hoja(M,nu,nv,f,fr,op){
+  const {nace=-1e6,crece=.8,azar=1,base=null,T=1,ao=true,dobla=null}=op;
+  const W=nu+1,P=[],C=[],N=[],fase=rnd()*255|0;
+  for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++){const q=f(i/nu,j/nv);let p=lleva(fr,q);if(dobla)p=dobla(p);P.push(p);C.push([q[3],q[4],q[5]]);}
+  const en=(i,j)=>P[clamp(j,0,nv)*W+clamp(i,0,nu)];
+  for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++){const a=en(i+1,j),b=en(i-1,j),c=en(i,j+1),d=en(i,j-1);
+    N.push(norm(cruz([a[0]-b[0],a[1]-b[1],a[2]-b[2]],[c[0]-d[0],c[1]-d[1],c[2]-d[2]])));}
+  for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){
+    const q=j*W+i,v=[q,q+1,q+W,q+W+1],c=[0,1,2].map(k=>(P[v[0]][k]+P[v[1]][k]+P[v[2]][k]+P[v[3]][k])/4);
+    const b=nace+crece*(j+.5)/nv+pow(rnd(),1.4)*azar*1.7,s=rnd()*255|0;
+    if(M.n+4>M.cupo)return;
+    for(const k of v){
+      const o=M.n++*10,B=o*4,p=P[k],n=N[k],col=C[k];
+      M.f[o]=p[0];M.f[o+1]=p[1];M.f[o+2]=p[2];M.f[o+3]=c[0];M.f[o+4]=c[1];M.f[o+5]=c[2];
+      for(let z=0;z<3;z++){M.i8[B+24+z]=n[z]*127;}
+      const som=ao?mix(.4,1,ss(1.12,1.62,sqrt(punto(p,p)))):1;
+      for(let z=0;z<3;z++)M.u8[B+28+z]=clamp(col[z]*som)*255;
+      M.f[o+8]=b;
+      const fl=base?clamp(Math.hypot(p[0]-base[0],p[1]-base[1],p[2]-base[2])/T/1.1):0;
+      M.u8[B+36]=fl*fl*255;M.u8[B+37]=fase;M.u8[B+38]=s;
+    }
+  }
+}
+const tubo=(M,camino,r,col,fr,op,lados=5,pasos=8)=>hoja(M,lados,pasos,(u,v)=>{
+  const p=camino(v),e=.02,a=camino(min(1,v+e)),b=camino(max(0,v-e));
+  const m=marco(p,[a[0]-b[0],a[1]-b[1],a[2]-b[2]]),R=r(v),q=lleva(m,[R*cos(u*TAU),0,R*sin(u*TAU)]);
+  return [...q,...col(v)];
+},fr,op);
+
+// ---------- Acomodo: cada flor tiene su propio espacio en la cúpula ----------
+const F=[];
+{
+  const n=LIRIOS+GERBERAS+ROSAS,cupo={L:LIRIOS,G:GERBERAS,R:ROSAS},orden=[];
+  while(orden.length<n)for(const t of['L','G','R'])if(cupo[t]-->0)orden.push(t);
+  // Prueba varios acomodos y se queda con el que deja más aire entre las flores
+  let mejor=-1;
+  for(let intento=0;intento<60;intento++){
+    const G=orden.map((t,k)=>{const y=1-(k+rnd())/n*.75,r=sqrt(1-y*y),a=k*ORO+rnd()*2;return {t,d:[r*cos(a),y,r*sin(a)],r:{L:.41,G:.39,R:.36}[t]};});
+    for(let it=0;it<260;it++)for(const a of G){
+      for(const b of G)if(a!==b){const an=Math.acos(clamp(punto(a.d,b.d),-1,1)),falta=(a.r+b.r)*(a.t==='L'&&b.t==='L'?1.15:1)-an;
+        if(falta>0){const m=norm(a.d.map((x,i)=>x-b.d[i]));a.d=norm(a.d.map((x,i)=>x+m[i]*falta*.16*(1-it/320)));}}
+      if(a.d[1]<.27)a.d=norm([a.d[0],.27,a.d[2]]);
+    }
+    let peor=9;for(const a of G)for(const b of G)if(a!==b)peor=min(peor,Math.acos(clamp(punto(a.d,b.d),-1,1))/(a.r+b.r));
+    if(peor>mejor){mejor=peor;F.splice(0,F.length,...G);}
+  }
+  window.aire=mejor;
+}
+// Mapa de alturas de lo ya colocado, para que los lirios se recuesten ENCIMA de sus vecinas
+const Q=140,ALC=2.1,altura=new Float32Array(Q*Q);
+const enMapa=p=>{const l=sqrt(punto(p,p)),a=Math.acos(clamp(p[1]/l,-1,1)),h=Math.hypot(p[0],p[2])||1;return [(p[0]/h*a/ALC*.5+.5)*(Q-1),(p[2]/h*a/ALC*.5+.5)*(Q-1),l];};
+const lee=(x,y)=>{const i=clamp(floor(x),0,Q-2),j=clamp(floor(y),0,Q-2),u=clamp(x-i),v=clamp(y-j),k=j*Q+i;return mix(mix(altura[k],altura[k+1],u),mix(altura[k+Q],altura[k+Q+1],u),v);};
+function anota(M,desde){
+  for(let k=desde;k<M.n;k++){const o=k*10,[x,y,l]=enMapa([M.f[o],M.f[o+1],M.f[o+2]]),i=Math.round(x),j=Math.round(y);
+    for(let b=-1;b<2;b++)for(let a=-1;a<2;a++){const X=i+a,Y=j+b;if(X>=0&&Y>=0&&X<Q&&Y<Q)altura[Y*Q+X]=max(altura[Y*Q+X],l);}}
+}
+function suaviza(){for(let r=0;r<3;r++){const c=altura.slice();for(let j=1;j<Q-1;j++)for(let i=1;i<Q-1;i++){let s=0;for(let b=-1;b<2;b++)for(let a=-1;a<2;a++)s+=c[(j+b)*Q+i+a];altura[j*Q+i]=s/9;}}}
+// Encoge cada flor justo del lado donde tiene una vecina
+function espacio(yo,real){
+  const vec=F.filter(o=>o!==yo).map(o=>{const c=punto(yo.d,o.d),sep=Math.acos(clamp(c,-1,1));
+    const extra=yo.t==='L'&&o.t!=='L'?1.32:1;
+    return {t:norm(o.d.map((x,i)=>x-yo.d[i]*c)),lim:sep*yo.r/(yo.r+o.r)*.95*extra,sep};}).filter(o=>o.sep<1.3);
+  return p=>{
+    let l=sqrt(punto(p,p));const d=p.map(x=>x/l),c=clamp(punto(d,yo.d),-1,1),a=Math.acos(c);if(a<.004)return p;
+    const t=norm(d.map((x,i)=>x-yo.d[i]*c));let e=1/real;
+    let suma=pow(1/real,6);
+    for(const v of vec){const k=punto(t,v.t);if(k>.08)suma+=pow(k/v.lim,6);}
+    e=pow(suma,-1/6)/real;const b=a*min(1,e*1.09);
+    let q=yo.d.map((x,i)=>x*cos(b)+t[i]*sin(b));
+    if(yo.t==='L'){const [x,y]=enMapa(q),h=lee(x,y)+.045,z=l-h,k=.07;l=h+.5*(z+sqrt(z*z+k*k));if(h<.2)l=sqrt(punto(p,p));}
+    return q.map(x=>x*l);
+  };
+}
+
+// ---------- Flores ----------
+function lirio(M,o,eje,giro,T,nace,dobla){
+  const N=40,rosa=hex(0xf0559a),fuerte=hex(0xc41a68),blanco=hex(0xfff3f6),pecas=hex(0x8a1244),garganta=hex(0xd3dc98);
+  for(let k=0;k<6;k++){
+    const den=k%2,L=.98*T*(.92+rnd()*.14),ancho=(den?.225:.165)*T,f1=rnd()*6,f2=rnd()*6,ab=1.2+rnd()*.42,ini=.5+rnd()*.12,lado=(rnd()-.5)*.13,tor=(rnd()-.5)*.5;
+    const R=[0],H=[0],ang=s=>ini+ab*pow(s,1.3)+.1*sin(s*5+f2)*s;
+    for(let j=1;j<=N;j++){const a=ang(j/N);R.push(R[j-1]+sin(a)*L/N);H.push(H[j-1]+cos(a)*L/N);}
+    const pts=Array.from({length:22},()=>[.12+rnd()*.46,(rnd()*2-1)*.6,.014+rnd()*.013]);
+    hoja(M,14,N,(uu,s)=>{
+      const u=uu*2-1,j=min(N,Math.round(s*N)),a=ang(s);
+      const w=ancho*pow(sin(PI*clamp(pow(s*.985+.015,.82))),.8)*(1+.05*sin(s*11+f1+u*2))+.018*T*(1-s);
+      const alza=(u*u*.36-.05*exp(-u*u*30)+tor*u*s*.6)*w+.03*T*sin(s*13+f1+u*1.5)*u*u*ss(.12,.5,s)+.012*T*sin(s*23+f2)*abs(u)*ss(.3,.7,s);
+      const r=.02*T+R[j]-cos(a)*alza,h=H[j]+sin(a)*alza+den*.014;
+      const veta=.05*sin(u*24)*(1-s);
+      let c=mix3(rosa,fuerte,exp(-u*u*8)*.7*ss(1,.5,s)+veta);
+      c=mix3(c,blanco,clamp(ss(.42,1,abs(u))*.95+ss(.72,1,s)*.8));
+      c=mix3(garganta,c,ss(.03,.2,s));
+      for(const p of pts){const ds=(s-p[0])*L,du=(u-p[1])*w,q=(ds*ds+du*du)/(p[2]*p[2]);if(q<1.6)c=mix3(c,pecas,.75*ss(1.6,.5,q));}
+      return [r,h,u*w+lado*T*s*s,...c];
+    },marco(o,eje,giro+k*TAU/6+(rnd()-.5)*.12),{nace:nace+k*.12,crece:.9,base:o,T,dobla});
+  }
+  const crema=hex(0xe9efc4),oxido=hex(0xb5450e),ambar=hex(0xe88a34);
+  for(let k=0;k<6;k++){
+    const fr=marco(o,eje,giro+(k+.5+(rnd()-.5)*.35)*TAU/6),ab=.2+rnd()*.12,al=.52+rnd()*.1,fin=[ab*T,al*T,0],op={nace:nace+1,base:o,T,dobla:null},g=rnd()*.8-.4;
+    tubo(M,s=>[ab*T*pow(s,1.8),al*T*s,.015*sin(s*5+k)*T],()=>.0115*T,()=>crema,fr,op);
+    hoja(M,7,6,(u,v)=>{const a=u*TAU,b=v*PI,x=.026*T*sin(b)*cos(a),z=.075*T*cos(b);return [fin[0]+x*cos(g)+z*sin(g),fin[1]+.024*T*sin(b)*sin(a)+z*.2,z*cos(g)-x*sin(g),...mix3(oxido,ambar,ss(-.4,1,sin(a)))];},fr,op);
+  }
+  tubo(M,s=>[.06*T*s*s,.66*T*s,0],s=>(.015+.022*ss(.86,.95,s))*T*(s>.99?.2:1),s=>s>.88?hex(0x9c5273):crema,marco(o,eje,giro),{nace:nace+1,base:o,T},6,12);
+}
+
+function rosa(M,o,eje,giro,T,nace,tono,dobla){
+  const n=27,osc=mix3(hex(0xc23a68),hex(0xd4587f),tono),cla=mix3(hex(0xf78fb0),hex(0xffc2d2),tono),fr=marco(o,eje,giro);
+  for(let k=0;k<n;k++){
+    const q=k/(n-1),abre=.03+1.12*pow(q,1.7),tramo=mix(1.9,.86,pow(q,.7)),r0=.02+.19*pow(q,.85),alto=mix(.5,.4,q)*(.94+rnd()*.12),ang=k*ORO+(rnd()-.5)*.35,f1=rnd()*6,f2=rnd()*6,lad=(rnd()-.5)*.1,m=(rnd()-.5)*.1;
+    hoja(M,12,11,(uu,s)=>{
+      const u=uu*2-1,borde=1-.24*pow(abs(u),2.4)-.05*exp(-u*u*18)*q+.025*sin(u*7+f1),sb=s*borde;
+      const riza=ss(.6,1,s)*(.25+.75*q),onda=.022*sin(u*5+f2)*s*s*(.4+q);
+      const r=(r0*pow(sb,.42)+sb*sin(abre)*.37+.085*riza*riza*(1-.3*u*u)+onda+.03*u*u*u*q)*T*1.02;
+      const h=(sb*cos(abre*.85)*alto+(1-q)*.06-.075*riza*riza*q+onda*.7+lad*u*s*.6)*T*1.15;
+      const a=ang+u*tramo*mix(.5,1,ss(0,.5,sb));
+      let c=mix3(osc,cla,clamp(ss(.3,1,s)*(.62+.3*q)+m+.05*sin(u*20)*(1-s)));c=mix3(c,[1,.93,.93],ss(.88,1,s)*.35);
+      return [r*cos(a),h,r*sin(a),...c];
+    },fr,{nace:nace+q*1.1,crece:.6,base:o,T:T*.9,dobla});
+  }
+}
+
+function gerbera(M,o,eje,giro,T,nace,dobla){
+  const base=hex(0xe9668c),medio=hex(0xf98fab),punta=hex(0xffbccb);
+  [[19,.66,0,.077,.0],[18,.6,.03,.071,.16],[14,.47,.06,.058,.32]].forEach(([n,L,h0,w0,sube],capa)=>{
+    for(let k=0;k<n;k++){
+      const l=L*(.9+rnd()*.13),cae=.03+rnd()*.11,tw=(rnd()-.5)*.7,m=rnd()*.2,lado=(rnd()-.5)*.09,f1=rnd()*6,dz=rnd()*.014;
+      hoja(M,6,12,(uu,s)=>{
+        const u=uu*2-1,w=w0*(.4+.6*ss(0,.5,s))*sqrt(max(0,1-pow(max(0,(s-.7)/.3),2.2)))*(1+.04*sin(s*9+f1));
+        const surco=.006*cos(u*PI*3)-.024*u*u+.01*sin(s*7+f1)*s;
+        let c=mix3(base,medio,ss(.05,.4,s));c=mix3(c,punta,clamp(ss(.35,1,s)*.65+m));c=c.map(x=>x*(1+.07*cos(u*PI*3)-.04));
+        return [(.12+(l-.12)*s)*T,(h0+dz+sube*s*(1-.45*s)-cae*s*s+surco+tw*u*w*s)*T,(u*w+lado*s*s)*T,...c];
+      },marco(o,eje,giro+(k+capa*.5+(rnd()-.5)*.34)*TAU/n),{nace:nace+capa*.3,crece:.8,base:o,T:T*.75,dobla});
+    }
+  });
+  const fr=marco(o,eje,giro),negro=hex(0x140709),cafe=hex(0x43161e),rosita=hex(0xd8527c),oro=hex(0xffd250),op={nace:nace+1.1,azar:.7,base:o,T:3};
+  for(let an=0;an<4;an++){const n=[20,26,31,34][an],r=[.105,.135,.165,.193][an];
+    for(let k=0;k<n;k++){const a=(k+an*.5+rnd()*.4)*TAU/n,rr=r+(rnd()-.5)*.016,h=.07+.035*rnd(),am=rnd()<[.75,.65,.45,.15][an];
+      hoja(M,4,3,(u,v)=>{const R=.0145*(1-v*.55),q=rr+.034*v;return [(q*cos(a)+R*cos(u*TAU))*T,(.03+h*v)*T,(q*sin(a)+R*sin(u*TAU))*T,...mix3(an?rosita:cafe,am?oro:hex(0xffa6be),ss(.4,.8,v))];},fr,op);}}
+  hoja(M,20,8,(u,v)=>{const r=.115*v,a=u*TAU,b=.5+.5*sin(a*11+v*30)*sin(v*26);return [r*cos(a)*T,(.112-.05*v*v+.01*b)*T,r*sin(a)*T,...mix3(negro,cafe,b*.7*v)];},fr,op);
+}
+function verde(M,o,eje,giro,T,nace,dobla){
+  const v1=hex(0x24573a),v2=hex(0x6fa567),f1=rnd()*6;
+  hoja(M,6,12,(uu,s)=>{const u=uu*2-1,w=.13*T*pow(sin(PI*pow(s*.97+.02,.8)),.9);
+    return [.3*T*s*s+.03,(.58*s-.1*s*s)*T+.02*sin(s*9+f1)*abs(u)+abs(u)*w*.3,u*w+.05*sin(s*3+f1)*s*T,...mix3(v1,v2,clamp(abs(u)*.35+.45*s-(abs(u)<.1?.15:0)))];
+  },marco(o,eje,giro),{nace,crece:.6,base:o,T,dobla});
+}
+function nube(M,o,eje,giro,T,nace){
+  const fr=marco(o,eje,giro),c1=hex(0xffe9ef),c2=mix3(hex(0xffc4d4),hex(0xfff6f2),rnd());
+  for(let k=0;k<6;k++)hoja(M,2,3,(uu,s)=>{const u=uu*2-1,w=.42*T*sin(PI*clamp(s*.86+.12)),a=k*TAU/6,x=T*s,z=u*w;
+    return [x*cos(a)-z*sin(a),T*(.3*s*s+(k%2)*.12+.15*abs(u)),x*sin(a)+z*cos(a),...mix3(c2,c1,s)];},fr,{nace,crece:.2,base:o,T:T*3,ao:false});
+  tubo(M,s=>[0,-.4*s,0],()=>.007,()=>[.3,.45,.28],fr,{nace,base:o,T:1},3,3);
+}
+const interp=(x,X,Y)=>{let i=0;while(i<X.length-2&&x>X[i+1])i++;const t=clamp((x-X[i])/(X[i+1]-X[i]));return mix(Y[i],Y[i+1],t*t*(3-2*t)*.5+t*.5);};
+function papel(M){
+  const tonos=[[hex(0xd98aa2),hex(0xffc9d6),hex(0xffeaf0)],[hex(0xe6bfc4),hex(0xfff0ee),hex(0xffffff)]];
+  [[5,.12,0,0],[6,.6,.11,.8]].forEach(([picos,gira,hueco,nace],capa)=>{
+    const [osc,cla,filo]=tonos[capa];
+    hoja(M,230,78,(u,s)=>{
+      const a=u*TAU,pico=pow(abs(((u*picos+gira)%1)*2-1),1.3),q=s*(.86+.14*pico);
+      const pli=sin(a*picos*3+1.4*picos)*.5+.3*sin(a*picos*5+2)+.3*sin(a*7+s*4)*s;
+      let r=interp(q,[0,.16,.24,.5,.78,1],[.8,.33,.3,1.12,1.84,2.16]);
+      r+=hueco*ss(.3,.9,q)+r*pli*.042*ss(1.02,.55,q)+.06*sin(a*picos*2+3+s*2)*ss(.65,1,q)+.012*sin(a*31+s*17)*ss(.3,.6,q);
+      const y=interp(q,[0,.16,.24,.5,.78,1],[-3.05,-2.35,-2.12,-1.2,-.38,.26])+.035*sin(a*picos+s*6)*ss(.6,1,q);
+      let c=mix3(osc,cla,clamp(.6+.3*pli+.15*s));c=mix3(c,filo,ss(.95,.985,s)*.8);
+      return [r*sin(a),y,r*cos(a),...c];
+    },MUNDO,{nace,crece:3,azar:2.2,ao:false});
+  });
+}
+function monio(M){
+  const g=hex(LISTON[0]),b=hex(LISTON[1]),op={nace:12.2,crece:.8,ao:false},sat=x=>mix3(mix3(g,b,clamp(x)),[1,.82,.88],ss(.86,1.1,x)*.5);
+  hoja(M,44,5,(u,v)=>{const a=u*TAU,r=.375+.025*sin(v*PI)+.008*sin(v*14+a*3);return [r*sin(a),-2.33+.23*v+.02*sin(a*2),r*cos(a),...sat(.45+.4*sin(v*9+a*2))];},MUNDO,{...op,nace:11.6});
+  for(const l of[-1,1]){
+    hoja(M,9,34,(u,v)=>{const a=v*TAU,k=sin(a/2),w=(u-.5)*(.1+.4*k),d=l>0?.92:1;
+      return [l*.74*d*k+.03*sin(u*9),-2.2+w-.16*k*k+.13*sin(a*.5)+.02*sin(u*12+v*5),.45+.2*sin(a)*k-.08*k+.03*cos(u*8+v*6),...sat(.5+.35*cos(u*9+v*5)-.3*(1-k)+.12*sin(a))];},MUNDO,op);
+    hoja(M,7,26,(u,v)=>{const w=(u-.5)*.2*(.55+.6*v);return [l*(.05+.34*v+.07*sin(v*5+l))+w,-2.24-(l>0?.95:.8)*v+(v>.94?-abs(u-.5)*.14:0)+w*.2*l,.45+.3*v-.12*v*v+.07*sin(v*8+l*1.3)+.02*cos(u*6),...sat(.5+.45*sin(v*8+l*1.3+u*1.5))];},MUNDO,{...op,nace:12.5});
+  }
+  hoja(M,12,8,(u,v)=>{const a=u*TAU,c=v*PI;return [.105*sin(c)*cos(a),-2.21+.125*cos(c),.47+.085*sin(c)*sin(a),...sat(.55+.4*sin(a*3+c*2))];},MUNDO,{...op,nace:12.5});
+}
+const ramo=nueva(720000);
+{
+  papel(ramo);
+  // Fondo muy oscuro y disparejo, que aparece ya cubierto por las flores: solo tapa huecos
+  const sombraV=(a,k)=>mix3([.045,.075,.05],[.13,.2,.12],pow(.5+.5*sin(a*17+k*23)*sin(a*5-k*41),2));
+  hoja(ramo,60,30,(u,v)=>{const a=u*TAU,b=v*PI*.6,r=1.1+.09*sin(a*11+b*5)*sin(b*13);return [r*sin(b)*cos(a),r*cos(b),r*sin(b)*sin(a),...sombraV(a,b)];},MUNDO,{nace:10.4,crece:.6,azar:1.5,ao:false});
+  hoja(ramo,40,14,(u,v)=>{const a=u*TAU,r=mix(1.09,.2,v)+.05*sin(a*13+v*9);return [r*sin(a),mix(-.3,-2.15,v),r*cos(a),...sombraV(a,v)];},MUNDO,{nace:10.2,crece:.8,azar:1.5,ao:false});
+  // Hojas solo en los huecos entre flores
+  let puestas=0;for(let k=0;k<1500&&puestas<60;k++){const y=.12+.88*rnd(),r=sqrt(1-y*y),a=rnd()*TAU,d=[r*cos(a),y,r*sin(a)];
+    if(F.every(f=>Math.acos(clamp(punto(f.d,d),-1,1))>f.r*(f.t==='L'?.6:.99))){puestas++;verde(ramo,d.map(x=>x*1.08),d,rnd()*TAU,.72+rnd()*.22,2.2+rnd()*1.5);}}
+  // Florecitas de nube entre las flores, para que los huecos no se vean solo verdes
+  let nubes=0;for(let k=0;k<6000&&nubes<150;k++){const y=.1+.9*rnd(),q=sqrt(1-y*y),a=rnd()*TAU,d=[q*cos(a),y,q*sin(a)];
+    if(F.every(f=>Math.acos(clamp(punto(f.d,d),-1,1))>f.r*(f.t==='L'?.5:.92))){nubes++;nube(ramo,d.map(x=>x*(1.42+.24*rnd())),norm(d.map(x=>x+(rnd()-.5)*.7)),rnd()*TAU,.052+.03*rnd(),5+rnd()*6);}}
+  // Primero rosas y gerberas; los lirios se recuestan encima
+  const orden=[...F].sort((a,b)=>a.d[1]-b.d[1]);orden.forEach((f,k)=>f.nace=3+k*.36);
+  const desde=ramo.n,en=(f,h)=>f.d.map(x=>x*h);
+  for(const f of orden){const g=rnd()*TAU;
+    if(f.t==='R')rosa(ramo,en(f,1.2),f.d,g,.92,f.nace,rnd(),espacio(f,.36));
+    if(f.t==='G')gerbera(ramo,en(f,1.56),norm([f.d[0]+(rnd()-.5)*.1,f.d[1],f.d[2]+(rnd()-.5)*.1]),g,.92,f.nace,espacio(f,.39));}
+  anota(ramo,desde);suaviza();
+  for(const f of orden)if(f.t==='L')lirio(ramo,en(f,1.36),f.d,rnd()*TAU,.88,f.nace,espacio(f,.43));
+  monio(ramo);
+}
+
+// ---------- Colibrí ----------
+// Ruta de vuelo: paradas en el aire y visitas a flores reales, unidas por arrancones suaves.
+// Se guarda en una tabla que también lee la tarjeta gráfica para soltar ahí las partículas.
+const VIVO=T_AMO+PASADA+.1,PASO=1/30,NT=Math.ceil((VIVO+5)/PASO),tabla=new Float32Array(256*Math.ceil(NT/256)*4);
+let N4=[0,-3,2,1.5],FASE=0,paradas=[];
+const gira3=(d,a)=>[d[0]*cos(a)+d[2]*sin(a),d[1],-d[0]*sin(a)+d[2]*cos(a)];
+// Lado por el que llega: de perfil a la cámara, sin rozar otras flores y sin salirse de la pantalla
+const ejeDe=(x,lado)=>norm([lado*.82+x[0]*.15,.24+x[1]*.2,.42+x[2]*.2]),HONDO={L:1.68,G:1.69,R:1.66};
+// Posición del pecho para que la punta del pico quede en el centro real de la flor (g = giro actual del ramo)
+function frente(f,lado,g,sep){const x=gira3(f.d,g),q=ejeDe(x,lado),G=x.map(v=>v*HONDO[f.t]),c=Math.hypot(q[0],q[2]),[ade,arr]=alcance(.66,-Math.asin(q[1]));
+  return {G,q,p:[G[0]+q[0]/c*ade+q[0]*sep,G[1]-arr+q[1]*sep,G[2]+q[2]/c*ade+q[2]*sep]};}
+// Margen: si la ruta se acerca demasiado a las flores o al papel, la empuja hacia afuera
+function rodea(p,m){if(m<=.01)return p;const l=sqrt(punto(p,p))||1,rh=Math.hypot(p[0],p[2])||1;let q=p;
+  const suave=x=>.5*(x+sqrt(x*x+.02))-.02,d1=l-2.02;if(d1<m+.2&&p[1]>-.5){const e=max(0,suave(m-d1));q=p.map(x=>x*(1+e/l));}
+  if(p[1]<.7){const rp=interp(p[1],[-3.05,-2.2,-1.2,-.38,.3],[.8,.38,1.14,1.88,2.2]),r1=Math.hypot(q[0],q[2]),e=max(0,suave(m-(r1-rp)))*(1-ss(.3,.7,p[1]))*ss(-3.5,-2.9,p[1]);q=[q[0]*(1+e/rh),q[1],q[2]*(1+e/rh)];}
+  return q;}
+// Viaje de A a B por fuera de la cúpula
+function entre(a,b,k,m){const e=k*k*k*(k*(k*6-15)+10),la=sqrt(punto(a,a)),lb=sqrt(punto(b,b)),da=norm(a),db=norm(b),c=clamp(punto(da,db),-.98,1),w=Math.acos(c);
+  const d=w<.01?db:da.map((x,j)=>(x*sin((1-e)*w)+db[j]*sin(e*w))/sin(w));return rodea(norm(d).map(x=>x*(mix(la,lb,e)+.24*sin(PI*k)*min(1,w))),m);}
+function hazRuta(quieto){
+  let sem=5;const az=()=>{sem=(sem*16807)%2147483647;return sem/2147483647;},giroEn=t=>quieto?0:.3*t;
+  paradas=[{a:-1,b:.2,p:()=>[0,.1,2.2],m:()=>[0,0,0]}];
+  let t=.2,ang=0;
+  while(t<T_NOMBRE-2.6){ // mientras arma el ramo: le da vueltas subiendo, a saltos
+    const v=.72+.35*az();ang+=1.05+.75*az();const s=ss(0,13,t+v),q=[sin(ang)*1.98,mix(-1.25,1.7,s)+(az()-.5)*.55,cos(ang)*mix(2.2,1.95,s)],b=t+v+.22+.4*az();
+    paradas.push({a:t+v,b,p:()=>q,m:()=>[0,q[1]*.5,0]});t=b;
+  }
+  const texto=T0=>{paradas.push({a:T0,b:T0+PASADA,p:t=>[N4[0]+N4[3]*((t-T0)/PASADA*2-1),N4[1]+.09*sin((t-T0)*5.5),N4[2]],m:t=>[N4[0]+N4[3]*((t-T0)/PASADA*2-1)+3,N4[1]-.5,N4[2]+.9]});return T0+PASADA;};
+  // Cada visita: LLEGA y frena -> BEBE (2 o 3 sorbos) -> RETROCEDE; entre visitas, DESPLAZAMIENTO rápido
+  let previas=[],dirUlt=null;
+  const elige=(a,b)=>{const op=[];for(const f of F)for(const lado of[-1,1]){if(previas.includes(f))continue;let ok=true;
+      for(const t of[a,(a+b)/2,b]){const d=gira3(f.d,giroEn(t)),q=ejeDe(d,lado);if(d[1]>.88||d[2]<.25||punto(q,d)<.2||abs(d[0]*1.68+q[0]*.95)>.98)ok=false;}
+      if(ok)op.push([f,lado]);}
+    if(op.length)return op[floor(az()*op.length)];
+    const m=(a+b)/2,z=[...F].filter(f=>f!==previas[previas.length-1]&&gira3(f.d,giroEn(m))[1]<.9).sort((u,v)=>gira3(v.d,giroEn(m))[2]-gira3(u.d,giroEn(m))[2])[0];return [z,gira3(z.d,giroEn(m))[0]>0?1:-1];};
+  const visita=(a,b,[f,lado])=>{
+    previas.push(f);if(previas.length>4)previas.shift();
+    const D=b-a,n=D>2.9?3:2,hondo={L:1.68,G:1.69,R:1.66}[f.t],d=t=>gira3(f.d,giroEn(t));
+    const sorbo=t=>{const u=(t-a-.4)/(D-.95);return u<=0||u>=1?0:.5-.5*cos(TAU*n*u);};
+    const eje=t=>ejeDe(d(t),lado);
+    const flor=t=>d(t).map(x=>x*hondo);
+    dirUlt=f.d;
+    paradas.push({a,b,n,flor,sorbo,come:true,p:t=>{const q=eje(t),G=flor(t),c=Math.hypot(q[0],q[2]),[ade,arr]=alcance(.66,-Math.asin(q[1])),u=t-a;
+      const sep=.3*(1-ss(0,.36,u))+.085*sorbo(t)+.46*ss(D-.5,D+.02,u);
+      return [G[0]+q[0]/c*ade+q[0]*sep,G[1]-arr+q[1]*sep,G[2]+q[2]/c*ade+q[2]*sep];},m:t=>{const q=eje(t);return q.map(x=>-x);},relativo:true});return f;};
+  const pasea=(t,fin,extra=0)=>{const n=max(1,Math.round((fin-t-extra)/3.3)),w=Array.from({length:n},()=>1+(az()-.5)*.3),tot=w.reduce((x,y)=>x+y),base=(fin-t-extra)/tot;
+    w.forEach((x,i)=>{const largo=x*base+(i?0:extra),f=elige(t+.7,t+largo),v=.44+(dirUlt?.2*Math.acos(clamp(punto(dirUlt,f[0].d),-1,1)):.2)+(i?0:extra);visita(t+v,t+largo,f);t+=largo;});return t;};
+  pasea(texto(T_NOMBRE),T_AMO-1.4,.7);
+  const A0=T_AMO+PASADA+1.3;texto(T_AMO);visita(A0,A0+3,elige(A0,A0+3));
+  const cru=new Float32Array(NT*3);let i=0;
+  for(let n=0;n<NT;n++){const t=n*PASO;while(i<paradas.length-1&&t>=paradas[i+1].a)i++;
+    let q;const A=paradas[i],B=paradas[i+1];
+    if(t<=A.b||!B){q=A.p(t);if(!A.come&&A.a>=0)q=rodea(q,.5);}
+    else{const k=clamp((t-A.b)/(B.a-A.b)),m=.55*(A.come||A.a<0?ss(0,.3,k):1)*(B.come?1-ss(.68,1,k):1);q=entre(A.come||A.a<0?A.p(t):rodea(A.p(t),.5),B.come?B.p(t):rodea(B.p(t),.5),k,m);}
+    // Deriva natural mientras flota
+    q[0]+=.007*sin(t*3.9);q[1]+=.009*sin(t*4.7+2);q[2]+=.007*sin(t*3.3+4);
+    cru.set(q,n*3);}
+  for(let n=0;n<NT;n++){let sw=0,s=[0,0,0];for(let k=-5;k<=5;k++){const m=clamp(n+k,0,NT-1),w=exp(-k*k/6);sw+=w;for(let j=0;j<3;j++)s[j]+=cru[m*3+j]*w;}
+    for(let j=0;j<3;j++)tabla[n*4+j]=s[j]/sw;}
+}
+const espera=h=>[.5*Math.tanh(3*sin(h*.75)),.1+.13*sin(h*1.2)+.03*sin(h*3.7),2.2+.1*sin(h*.9)];
+const rutaT=t=>{const a=espera(t+FASE);if(t<=0)return a;const x=clamp(t/PASO,0,NT-2),i=floor(x),f=x-i,q=[0,1,2].map(j=>mix(tabla[i*4+j],tabla[i*4+4+j],f));return mix3(a,q,ss(0,1.1,t));};
+const miraT=t=>{if(t<=.2)return [sin((t+FASE)*.75+1.2)>0?6:-6,-.4,4.2];let i=0;while(i<paradas.length-1&&t>=paradas[i+1].a)i++;const A=paradas[i],B=paradas[i+1];
+  const ver=(X,x)=>X.relativo?X.m(x).map((v,j)=>v*3+rutaT(t)[j]):X.m(x);if(t<=A.b||!B)return ver(A,t);const k=(t-A.b)/(B.a-A.b);return mix3(ver(A,t),ver(B,t),ss(.02,.45,k));};
+// ---------- Bucle final: polinización en vivo ----------
+// Estados: 'vuela' (rápido, rodeando) -> 'bebe' (frena, 2 o 3 sorbos, retrocede) -> otra flor distinta.
+// Usa el giro real del ramo en cada instante, así que acierta aunque lo muevan con el dedo.
+let LIMX=1,hist=[],VM=null,polen=[],petalos=[],semV=77;
+const azV=()=>{semV=(semV*16807)%2147483647;return semV/2147483647;};
+function eligeV(g,w){const previas=VM?VM.previas:[],op=[],resp=[];
+  for(const f of F)for(const lado of[-1,1]){if(previas.includes(f))continue;let ok=true,peor=9;
+    for(const dt of[.6,1.9,3.3]){const d=gira3(f.d,g+w*dt),q=ejeDe(d,lado),e=punto(q,d);peor=min(peor,e+d[2]*.5);if(d[1]>.88||d[2]<.25||e<.2||abs(d[0]*1.68+q[0]*.95)>LIMX)ok=false;peor-=1.5*max(0,abs(d[0]*1.68+q[0]*.95)-LIMX);}
+    if(ok)op.push([f,lado]);if(gira3(f.d,g+w)[1]<.92)resp.push([peor,f,lado]);}
+  if(op.length)return op[floor(azV()*op.length)];const z=resp.sort((a,b)=>b[0]-a[0])[0];return [z[1],z[2]];}
+function pasoV(t,g,w){
+  if(!VM){const [f,lado]=eligeV(g,w);VM={fase:'vuela',a:VIVO,b:VIVO+1.25,A:x=>rutaT(x),mA:x=>miraT(x),f,lado,previas:[f],arranque:true};}
+  const v=VM;let p,m,s=-1;
+  if(v.fase==='vuela'&&t>=v.b){const h=1.6+1.3*azV();v.fase='bebe';v.a=v.b;v.D=h+.86;v.n=h>2.25?3:2;v.b=v.a+v.D;v.cae=0;}
+  if(v.fase==='bebe'&&t>=v.b){const f=v.f,l=v.lado,[f2,l2]=eligeV(g,w),an=Math.acos(clamp(punto(gira3(f.d,g),gira3(f2.d,g)),-1,1));
+    // Al irse, la flor suelta dos o tres pétalos que se lleva la brisa
+    {const G=frente(f,l,g,0).G,n=azV()>.5?3:2;for(let i=0;i<n;i++)petalos.push([t+i*.22,...G.map(z=>z*1.06+(azV()-.5)*.16),azV(),azV(),azV()]);}
+    v.fase='vuela';v.a=v.b;v.b=v.a+.46+.24*an;v.A=(x,gg)=>frente(f,l,gg,.34).p;v.mA=(x,gg)=>{const q=frente(f,l,gg,.34);return q.p.map((z,i)=>z-q.q[i]*3);};v.f=f2;v.lado=l2;v.arranque=false;v.previas.push(f2);if(v.previas.length>4)v.previas.shift();}
+  if(v.fase==='vuela'){const k=clamp((t-v.a)/(v.b-v.a)),B=frente(v.f,v.lado,g,.3);p=entre(v.A(t,g),B.p,k,.62*ss(0,.3,k)*(1-ss(.68,1,k)));m=mix3(v.mA(t,g),B.p.map((z,i)=>z-B.q[i]*3),ss(.02,.45,k));}
+  else{const u=t-v.a,x=(u-.4)/(v.D-.95),so=x<=0||x>=1?0:.5-.5*cos(TAU*v.n*x),B=frente(v.f,v.lado,g,.3*(1-ss(0,.36,u))+.085*so+.34*ss(v.D-.5,v.D,u));p=B.p;m=p.map((z,i)=>z-B.q[i]*3);s=so;
+    if(gira3(v.f.d,g)[2]<-.05&&u<v.D-.5&&u>.4){v.D=u+.5;v.b=v.a+v.D;} // si lo giraron y la flor quedó atrás, se va a otra
+    // El polen sale solo mientras el pico está dentro
+    if(x>0&&x<1&&so<.45&&t>v.cae){v.cae=t+.055+.05*azV();polen.push([t,...B.G,azV(),azV(),azV()]);}}
+  // Rastro de polen: se le desprende del cuerpo mientras se mueve, y casi nada cuando está quieto
+  const an=hist[hist.length-1];if(an){const dx=[0,1,2].map(i=>p[i]-an.p[i]),ra=Math.hypot(...dx)*60;v.ras=(v.ras||0)+min(2.4,ra*.85+.03)*ss(VIVO+.2,VIVO+1,t);
+    while(v.ras>1){v.ras--;const k=azV();polen.push([t+.05,...[0,1,2].map(i=>p[i]-dx[i]*k+(azV()-.5)*.24-(i===1?.1:0)),azV(),azV(),azV(),1]);}}
+  hist.push({t,p:[p[0]+.007*sin(t*3.9),p[1]+.009*sin(t*4.7+2),p[2]+.007*sin(t*3.3+4)],m,s,G:frente(v.f,v.lado,g,0).G});
+}
+function avanzaV(t,g,w){
+  if(t<VIVO-.08){if(VM){VM=null;hist=[];polen=[];petalos=[];semV=77;}return;}
+  const u=hist.length?hist[hist.length-1].t:0;if(hist.length&&(t<hist[0].t||t>u+1)){VM=null;hist=[];polen=[];petalos=[];semV=77;}
+  let x=hist.length?hist[hist.length-1].t+1/60:VIVO;for(;x<=t+.09;x+=1/60)pasoV(x,g+(x-t)*w,w);
+  while(hist.length>700)hist.shift();while(polen.length&&polen[0][0]<t-3.6)polen.shift();while(petalos.length&&petalos[0][0]<t-6)petalos.shift();
+}
+const lugar=t=>{const i=clamp((t-hist[0].t)*60,0,hist.length-1.001),j=floor(i);return [hist[j],hist[min(j+1,hist.length-1)],i-j];};
+const ruta=t=>{if(t<=VIVO||!hist.length)return rutaT(t);const [a,b,f]=lugar(t);return mix3(a.p,b.p,f);};
+const miraA=t=>{if(t<=VIVO||!hist.length)return miraT(t);const [a,b,f]=lugar(t);return mix3(a.m,b.m,f);};
+const bebiendo=t=>{if(t<=0)return null;if(t>VIVO&&hist.length){const h=lugar(t)[0];return h.s<0?null:{s:h.s,G:h.G};}for(const x of paradas)if(x.come&&t>=x.a&&t<=x.b)return {G:x.flor(t),s:x.sorbo(t)};return null;};
+
+// Cuerpo con inercia: cada parte persigue a la anterior con su propio resorte
+const AVE={n:0};
+const resorte=(e,k,meta,w,z,dt,ang)=>{const d=ang?Math.atan2(sin(meta-e[k]),cos(meta-e[k])):meta-e[k];e[k+'v']=(e[k+'v']||0)+(d*w*w-2*z*w*(e[k+'v']||0))*dt;e[k]+=e[k+'v']*dt;};
+function sigue(e,t,dt,nuevo){
+  const h=.066,p=ruta(t),p0=ruta(t-h),p1=ruta(t+h),v=p.map((_,i)=>(p1[i]-p0[i])/(2*h)),ac=p.map((x,i)=>clamp((p1[i]-2*x+p0[i])/(h*h),-30,30));
+  const m=miraA(t),d=[m[0]-p[0],m[1]-p[1],m[2]-p[2]],rap=Math.hypot(v[0],v[2]),w=ss(1.3,3,rap),dh=Math.hypot(d[0],d[2])||1;
+  const gx=d[0]/dh*(1-w)+v[0]/(rap+.01)*w*1.3,gz=d[2]/dh*(1-w)+v[2]/(rap+.01)*w*1.3,rumbo=Math.atan2(gx,gz);
+  if(nuevo){for(const k in e)delete e[k];Object.assign(e,{r:rumbo,el:.7,l:0,cr:rumbo,ce:0,tr:rumbo,te:.7,ab:.15,f:t*70});}
+  const r=e.r,af=ac[0]*sin(r)+ac[2]*cos(r),al=ac[0]*cos(r)-ac[2]*sin(r),vf=v[0]*sin(r)+v[2]*cos(r);
+  const beb=bebiendo(t),freno=ss(1.5,9,-af),giroV=clamp((e.rv||0)*.12,-1,1);
+  resorte(e,'r',rumbo,17,.92,dt,true);
+  resorte(e,'el',clamp((beb?.66-.07*beb.s:.7)-.5*ss(.5,2.8,vf)-.012*clamp(af,-14,14)+.03*clamp(v[1],-2,2),.12,.9),17,.95,dt);
+  resorte(e,'l',clamp(al*.035+(e.rv||0)*.045,-.6,.6),15,.9,dt);
+  // La cabeza se adelanta al giro y se mantiene nivelada
+  resorte(e,'cr',e.r+clamp(Math.atan2(sin(rumbo-e.r),cos(rumbo-e.r)),-.8,.8),30,.95,dt,true);
+  resorte(e,'ce',clamp(Math.atan2(d[1],dh)*(1-w)+w*clamp(v[1]*.08,-.25,.25)-(beb?.05*beb.s:0),-.9,.45),26,.95,dt);
+  // La cola es un timón rígido: sigue a la espalda y solo se mueve al frenar o girar
+  resorte(e,'tr',e.r-.2*giroV,26,1,dt,true);
+  resorte(e,'te',clamp(e.el+.04+.24*freno,.05,1.1),26,1,dt);
+  resorte(e,'ab',.13+.26*freno+.14*abs(giroV),20,1,dt);
+  e.f+=dt*(70+10*ss(0,8,abs(af))-12*ss(0,-2,v[1]));e.vf=vf;e.p=p;
+}
+// Malla que se vuelve a calcular en cada cuadro
+let puntaIdx=0;const VA=new Float32Array(9000*10),IA=[];let nA=0,primera=true,opacos=0;
+function parche(nu,nv,parte,alfa,f){
+  const b=nA,P=[];for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++)P.push(f(i/nu,j/nv));
+  const W=nu+1;
+  for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++){const a=P[j*W+min(i+1,nu)],c=P[j*W+max(i-1,0)],d=P[min(j+1,nv)*W+i],e=P[max(j-1,0)*W+i],p=P[j*W+i],o=nA++*10;
+    const n=norm(cruz([a[0]-c[0],a[1]-c[1],a[2]-c[2]],[d[0]-e[0],d[1]-e[1],d[2]-e[2]]));
+    for(let z=0;z<3;z++)VA[o+z]=AVE.p[z]+(p[z]-AVE.p[z])*TAMANO;VA[o+3]=n[0];VA[o+4]=n[1];VA[o+5]=n[2];VA[o+6]=i/nu;VA[o+7]=j/nv;VA[o+8]=parte;VA[o+9]=alfa;
+    if(primera&&i<nu&&j<nv){const q=b+j*W+i;IA.push(q,q+1,q+W,q+1,q+W+1,q+W);}}
+}
+const SX=[0,.08,.2,.33,.45,.54,.62,.69,.75,.82,.885,.94,.975,1],SR=[.027,.037,.053,.069,.0775,.0755,.066,.0535,.0495,.056,.0565,.044,.027,.0095];
+const TAMANO=1.35,EJE=48,LC=.6,PICO=.375;
+const cuello=s=>.3*ss(.5,.62,s)*(1-ss(.66,.8,s)); // curva del cuello
+// Dónde queda la punta del pico respecto al pecho, para que llegue justo al centro de la flor
+function alcance(el,ce){let a=0,b=0;for(let i=Math.round(EJE*.45)+1;i<=EJE;i++){const s=i/EJE,x=mix(el,ce,ss(.5,.8,s))+cuello(s);a+=cos(x)*LC/EJE;b+=sin(x)*LC/EJE;}
+  a+=cos(ce)*(PICO-.02)+sin(ce)*.03;b+=sin(ce)*(PICO-.02)-cos(ce)*.03;return [a*TAMANO,b*TAMANO];}
+function dibujaAve(e){
+  nA=0;const p=e.p,C=[],marcoEn=s=>{const cu=ss(.5,.8,s),co=1-ss(0,.34,s);
+    const r=e.r+(Math.atan2(sin(e.cr-e.r),cos(e.cr-e.r)))*cu+clamp(Math.atan2(sin(e.tr-e.r),cos(e.tr-e.r)),-.3,.3)*co,el=mix(mix(e.el,e.te,co),e.ce,cu)+cuello(s),l=e.l*(1-.85*cu)*(1-.25*co);
+    const T=[cos(el)*sin(r),sin(el),cos(el)*cos(r)],R0=[cos(r),0,-sin(r)],U0=cruz(T,R0);
+    return {T,R:R0.map((x,i)=>x*cos(l)-U0[i]*sin(l)),U:U0.map((x,i)=>x*cos(l)+R0[i]*sin(l))};};
+  const M=[];for(let i=0;i<=EJE;i++)M.push(marcoEn(i/EJE));
+  const i0=Math.round(EJE*.45),late=.004*sin(e.f);C[i0]=[p[0],p[1]+late,p[2]];
+  for(let i=i0+1;i<=EJE;i++)C[i]=C[i-1].map((x,k)=>x+M[i].T[k]*LC/EJE);
+  for(let i=i0-1;i>=0;i--)C[i]=C[i+1].map((x,k)=>x-M[i].T[k]*LC/EJE);
+  const en=(s,a,b,c)=>{const i=clamp(Math.round(s*EJE),0,EJE),m=M[i];return C[i].map((x,k)=>x+m.R[k]*a+m.U[k]*b+m.T[k]*c);};
+  // Cuerpo
+  parche(26,EJE,0,1,(u,s)=>{const a=u*TAU,q=interp(s,SX,SR),c=cos(a),v=c<0?mix(1,1.1,ss(.2,.5,s)*(1-ss(.6,.74,s))):.95;return en(s,sin(a)*q*.95,c*q*v,0);});
+  // Pico, un poco curvo
+  parche(7,8,1,1,(u,s)=>{const a=u*TAU,q=mix(.0098,.0016,pow(s,.75));return en(1,sin(a)*q,-.01+cos(a)*q-.02*s*s,-.02+PICO*s);});
+  puntaIdx=nA-1;
+  // Ojos
+  for(const l of[-1,1])parche(8,6,2,1,(u,v)=>{const a=u*TAU,b=v*PI,q=.0138;return en(.868,l*.0475+q*sin(b)*cos(a),.012+q*cos(b),q*sin(b)*sin(a));});
+  // Cola en abanico
+  for(let k=0;k<10;k++){const x=(k-4.5)/4.5,a=x*e.ab,L=.175+.085*pow(abs(x),1.25); // las de afuera son más largas: corte en V
+    parche(2,8,3,abs(x),(u,q)=>{const w=(u-.5)*.032*(.75+.55*q)*(1-.75*ss(.8,1,q)),z=.075-(L+.075)*q,y=.012*(1-q)*(1-q)-.03*abs(x)*(.5+.5*q)-.01*q*q-w*Math.sign(x)*.7;return en(0,x*.013*(1-q)-sin(a)*z*(z<0?1:.2)+w*cos(a),y,z*cos(a)+w*sin(a));});}
+  opacos=IA.length&&primera?IA.length:opacos;
+  // Alas flexibles: la punta va retrasada, la hoja se tuerce y se voltea en cada batida (dibujan un ocho)
+  const mc=M[Math.round(EJE*.56)],rr=e.r,ti=clamp(.1+.6*(.7-e.el)+.1*e.vf,-.25,.85),fw=[sin(rr),0,cos(rr)],lat=[cos(rr),0,-sin(rr)];
+  const cl=cos(e.l),sl=sin(e.l),up=[0,1,0],R=lat.map((x,i)=>x*cl-up[i]*sl),U=up.map((x,i)=>x*cl+lat[i]*sl),n=U.map((x,i)=>x*cos(ti)+fw[i]*sin(ti)),D=fw.map((x,i)=>x*cos(ti)-U[i]*sin(ti));
+  // Punto del ala en una fase dada (k: del borde frontal al trasero, s: del hombro a la punta)
+  const am=1.12,hombro=[-1,1].map(l=>en(.57,l*.05,.034,0)),pala=(l,fa,k,s)=>{
+    const f=fa-.55*s*s-.25*k*s,fi=.16+am*sin(f),de=.1+.13*sin(2*f)+.1*s*s,be=PI/2-.95*Math.tanh(2.2*cos(f-.2*s)),ch=interp(s,[0,.12,.32,.6,.84,1],[.052,.082,.084,.066,.04,.002]),sp=.6*s;
+    const cd=cos(de),dx=l*cos(fi)*cd,dz=sin(fi)*cd,dy=sin(de),tz=cos(fi),tx=-l*sin(fi),cc=(.3-k)*ch+.035*sin(PI*min(1,s*1.5))*(1-s)-.17*pow(s,2.3),cb=cos(be)*cc,sb=sin(be)*cc,ho=hombro[l<0?0:1];
+    return ho.map((x,i)=>x+R[i]*(dx*sp+tx*cb)+D[i]*(dz*sp+tz*cb)+n[i]*(dy*sp+sb));};
+  for(const l of[-1,1]){
+    parche(26,12,5,1,(q,s)=>pala(l,e.f-q*2.5,.4,s)); // el aire que barrió: una sola lámina que se desvanece
+    parche(8,14,4,1,(k,s)=>pala(l,e.f,k,s));
+  }
+  primera=false;
+}
+// Polvito que el colibrí va dejando siempre
+const polvo=nueva(4*1700);
+for(let k=0;k<1700;k++){const c=mix3(hex(0xff9dbd),hex(0xffe3a8),rnd()),z=.006+.012*pow(rnd(),2);
+  hoja(polvo,1,1,(u,v)=>[(u-.5)*z*2,(v-.5)*z*2,0,...c],{...MUNDO,o:[rnd()*2-1,rnd()*2-1,rnd()*2-1]},{nace:rnd()*5,crece:0,azar:0,ao:false});}
+
+// ---------- WebGL ----------
+const lienzo=document.getElementById('c'),gl=lienzo.getContext('webgl2',{antialias:true,alpha:false,powerPreference:'high-performance'});
+const abrir=document.getElementById('abrir'),son=document.getElementById('son'),audio=document.getElementById('cancion');
+if(!gl)abrir.firstChild.textContent='Este navegador no puede mostrar el ramo. Prueba abrirlo en Chrome o Safari actualizado.';
+else{
+const prog=(v,f)=>{const p=gl.createProgram();[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]].forEach(([t,s])=>{const h=gl.createShader(t);gl.shaderSource(h,'#version 300 es\nprecision highp float;\nprecision highp int;\n'+s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(h));gl.attachShader(p,h);});
+  ['aP','aO','aN','aC','aB','aE'].forEach((n,i)=>gl.bindAttribLocation(p,i,n));gl.linkProgram(p);
+  if(!gl.getProgramParameter(p,gl.LINK_STATUS)){console.error(gl.getProgramInfoLog(p));return null;}
+  const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const k=gl.getActiveUniform(p,i).name;u[k]=gl.getUniformLocation(p,k);}return {p,u};};
+const f1=x=>x.toFixed(4);
+const RUTA=`uniform float uT,uF;uniform highp sampler2D uRuta;
+vec3 punto(int i){return texelFetch(uRuta,ivec2(i&255,i>>8),0).xyz;}
+vec3 ruta(float t){float h=t+uF;vec3 a=vec3(.5*tanh(3.*sin(h*.75)),.1+.13*sin(h*1.2)+.03*sin(h*3.7),2.2+.1*sin(h*.9));if(t<=0.)return a;
+ float q=clamp(t*30.,0.,${f1(NT-2)});int i=int(q);
+ return mix(a,mix(punto(i),punto(i+1),fract(q)),smoothstep(0.,1.1,t));}`;
+const VUELO=`in vec3 aP,aO,aN,aC;in float aB;in vec4 aE;uniform mat4 uM,uVP,uL;uniform int uModo;uniform float uV;out float vG,vT;
+`+RUTA+`
+mat3 gira(vec3 a,float t){float c=cos(t),s=sin(t);a=normalize(a);vec3 k=a*(1.-c);return mat3(k.x*a+vec3(c,a.z*s,-a.y*s),k.y*a+vec3(-a.z*s,c,a.x*s),k.z*a+vec3(a.y*s,-a.x*s,c));}
+vec3 azar(float s){return fract(sin(vec3(s*127.1+aO.x*31.7,s*311.7+aO.y*57.3,s*74.7+aO.z*43.1))*vec3(43.75,22.57,37.19))*2.-1.;}
+vec4 vuela(){vG=1.;vT=0.;
+ 
+ if(uModo==2){float ed=mod(uT+aB,5.),n=uT-ed;if(n>${f1(VIVO)})return vec4(0.,0.,0.,-1.);vec3 p=ruta(n)+aO*vec3(.17,.2,.17)+vec3(0.,-.05,0.);
+  p+=aO.zxy*.035*ed+.03*sin(ed*1.3+aO*9.)+vec3(0.,-.018*ed*ed,0.);
+  float z=smoothstep(.22,.5,ed)*pow(1.-ed/5.,.7)*(.65+.35*sin(uT*7.+aB*40.));vG=.2;return vec4(p+gira(aO,uT*4.+aB*9.)*(aP-aO)*1.5*z,1.);}
+ if(uModo==0)return uM*vec4(aP,1.);
+ vec3 az=azar(aE.z);float dur=3.1+az.x*.7,g=clamp((uT-aB)/dur,0.,1.);
+ if(g<=0.)return vec4(0.,0.,0.,-1.);
+ // La brisa mueve cada pétalo por su cuenta
+ float f=aE.y*6.283;vec3 br=vec3(sin(uT*1.3+f+aP.y),.6*sin(uT*1.7+f*2.),cos(uT*1.05+f+aP.x))*aE.x*.034*uV;
+ br+=vec3(sin(uT*.8+aP.y*.7),0.,cos(uT*.65+aP.y*.6))*.012*uV*smoothstep(-2.2,1.5,aP.y);
+ // Ya puesta, cada partícula conserva su tono y un temblor mínimo: se nota de qué está hecho
+ vT=aE.z-.5;vec3 meta=(uM*vec4(aO+br+aN*(aE.z-.5)*.009,1.)).xyz,d=mat3(uM)*(aP-aO);
+ if(g>=1.)return vec4(meta+d,1.);
+ vG=g;float e=smoothstep(.16,1.,g);e=mix(e,e*e*(3.-2.*e),.4);
+ vec3 ini=ruta(aB)+az*vec3(.24,.26,.24)-vec3(0.,.12*g,0.);float arco=sin(smoothstep(.12,1.,g)*3.1416);
+ vec3 p=mix(ini,meta,e)+arco*(az.yzx*.42+vec3(sin(g*7.+f)*.16,-.22+.2*az.y,cos(g*7.+f)*.16));
+ float tam=max(length(d),.004),esc=mix(min(.5,.0105/tam),1.,smoothstep(.8,1.,g))*smoothstep(.07,.17,g);
+ return vec4(p+gira(az+vec3(0.,.01,0.),(1.-e)*(7.+4.*az.z))*d*esc,1.);}`;
+const VE=VUELO+`out vec3 vN,vC,vW;out vec4 vS;void main(){vec4 w=vuela();vW=w.xyz;vN=mat3(uM)*aN;vC=aC;if(w.w<0.){gl_Position=vec4(2.,2.,2.,1.);return;}vS=uL*w;gl_Position=uVP*w;}`;
+// Si el teléfono no acepta la luz completa, usa una versión sencilla para que nunca quede vacío
+const escena=prog(VE,
+`in vec3 vN,vC,vW;in vec4 vS;in float vG,vT;uniform vec3 uOjo,uLuz;uniform float uPiso,uAlfa;uniform highp sampler2DShadow uSm;out vec4 o;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+void main(){if(gl_FragCoord.y<uPiso*(.96+.16*h(floor(gl_FragCoord.xy/4.))))discard;
+ if(uAlfa>1.5){vec2 k=floor(gl_FragCoord.xy);if(abs(mod(k.x+2.*k.y,4.)-(uAlfa-2.))>.5)discard;} // cuatro posiciones del ala, entretejidas
+ vec3 v=normalize(uOjo-vW),n=normalize(vN);if(dot(n,v)<0.)n=-n;
+ float d=dot(n,uLuz);vec3 q=vS.xyz*.5+.5;q.z-=.005;float s=0.;
+ for(int i=0;i<8;i++){float a=float(i)*2.4+h(gl_FragCoord.xy)*6.283;s+=texture(uSm,q+vec3(cos(a),sin(a),0.)*.0042*sqrt((float(i)+.5)/8.));}s*=.125;
+ // Luz suave que también atraviesa los pétalos
+ float dif=max(0.,(d+.4)/1.4)*mix(.3,1.,s),tras=max(0.,-d)*.42*mix(.5,1.,s);
+ vec3 c=mix(vC,vC*vC,.38)*(1.+vT*.3)+max(0.,vT-.4)*.7*vC;
+ vec3 rel=vec3(.40,.35,.41)*(.7+.3*n.y)+vec3(.22,.19,.21)*max(0.,dot(n,v));
+ vec3 col=c*(rel+dif*vec3(.98,.92,.88))+vC*vC*tras*vec3(1.1,.7,.75);
+ col+=pow(max(0.,dot(n,normalize(uLuz+v))),18.)*s*.1+pow(1.-max(0.,dot(n,v)),3.)*.13*vC;
+ float vu=1.-smoothstep(.75,1.,vG);col=mix(col,mix(vC,vec3(1.,.86,.8),.35)*1.1,vu*.8);
+ o=vec4(col,1.);}`)||prog(VE,`in vec3 vN,vC,vW;in vec4 vS;in float vG,vT;uniform vec3 uOjo,uLuz;uniform float uPiso;out vec4 o;
+void main(){if(gl_FragCoord.y<uPiso)discard;vec3 n=normalize(vN);if(dot(n,uOjo-vW)<0.)n=-n;o=vec4(vC*(.5+.6*max(0.,dot(n,uLuz)*.7+.3)),1.);}`);
+if(!escena)abrir.firstChild.textContent='Este teléfono no pudo dibujar el ramo. Prueba abrir la página en Chrome.';
+// Plumaje: tornasol según el ángulo, garganta rubí, alas translúcidas
+const VP_AVE=`layout(location=0) in vec3 aP;layout(location=1) in vec3 aN;layout(location=2) in vec4 aK;uniform mat4 uVP;out vec3 vN,vW;out vec4 vK;void main(){vN=aN;vW=aP;vK=aK;gl_Position=uVP*vec4(aP,1.);}`;
+const plumas=prog(VP_AVE,`in vec3 vN,vW;in vec4 vK;uniform vec3 uOjo,uLuz;uniform vec2 uTam;uniform highp sampler2D uProf;out vec4 o;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+void main(){if(gl_FragCoord.z>texture(uProf,gl_FragCoord.xy/uTam).r+.0004)discard;
+ vec3 v=normalize(uOjo-vW),n=normalize(vN);if(dot(n,v)<0.)n=-n;float parte=floor(vK.z+.5);vec3 H=normalize(uLuz+v),c;float al=1.,bri=0.;
+ if(parte<.5){float a=vK.x*6.2832,ar=cos(a),s=vK.y;
+  float fil=mix(46.,74.,smoothstep(.55,.8,s)),num=mix(28.,34.,smoothstep(.55,.8,s));vec2 q=vec2(vK.x*num,-s*fil);q.x+=.5*mod(floor(q.y),2.);vec2 id=floor(q),f=fract(q)-.5;
+  float r=h(id),esc=smoothstep(.62,.3,length(f*vec2(1.,.8)+vec2(0.,.12))),barba=.92+.08*sin(f.x*40.+f.y*9.);
+  vec3 t=normalize(cross(n,vec3(0.,1.,.01)));n=normalize(n+t*(f.x*.2+(r-.5)*.16)+vec3(0.,1.,0.)*(f.y*.14+(r-.5)*.12));
+  float nv=max(dot(n,v),0.),nh=max(dot(n,H),0.);
+  vec3 verde=mix(vec3(.03,.19,.13),vec3(.10,.47,.29),nh*nh);verde=mix(verde,vec3(.46,.56,.20),pow(nh,10.)*.22);verde=mix(verde,vec3(.10,.36,.38),pow(1.-nv,2.)*.45);verde=mix(vec3(dot(verde,vec3(.3,.59,.11))),verde,.8)+vec3(.035,.02,.03);verde*=(.78+.26*esc)*(.9+.2*r);
+  vec3 vientre=mix(vec3(.62,.60,.57),vec3(.95,.93,.90),.45+.55*esc)*(.93+.08*r);
+  vec3 rubi=mix(vec3(.16,.0,.05),vec3(1.,.05,.30),smoothstep(.35,.95,nh));rubi=mix(rubi,vec3(1.,.42,.22),pow(nh,16.)*.35);rubi*=(.6+.55*esc);
+  float pz=smoothstep(.12,-.42,ar+(r-.5)*.28+.25*smoothstep(.5,.1,s)-.12);c=mix(verde,vientre,pz);
+  float go=smoothstep(.63,.68,s+(r-.5)*.03)*smoothstep(.985,.95,s)*smoothstep(.12,-.06,ar+(r-.5)*.16-.1*smoothstep(.85,.95,s));c=mix(c,rubi,go);
+  float co=smoothstep(.61,.645,s)*smoothstep(.70,.66,s)*smoothstep(-.1,-.4,ar);c=mix(c,vientre,co);
+  float ce=length(vec2((abs(sin(a))>.0?ar:1.)-.2,(s-.868)*14.));c*=mix(.35,1.,smoothstep(.22,.5,ce));c=mix(c,vec3(.95),smoothstep(.13,.05,length(vec2(ar-.27,(s-.82)*9.)))*.9);
+  c*=barba;bri=pow(nh,16.)*.05*(1.-pz);}
+ else if(parte<1.5){c=vec3(.045,.042,.05);bri=pow(max(dot(n,H),0.),20.)*.35;}
+ else if(parte<2.5){c=vec3(.012,.01,.014);bri=smoothstep(.955,.985,dot(n,normalize(v+vec3(-.22,.5,.1))))*1.25+pow(max(dot(n,H),0.),60.)*.5+pow(1.-max(dot(n,v),0.),3.)*.12;}
+ else if(parte<3.5){float nh=max(dot(n,H),0.),cen=abs(vK.x-.5)*2.;c=mix(vec3(.03,.26,.17),vec3(.04,.045,.07),smoothstep(.15,.65,vK.y));c+=vec3(.05,.12,.20)*pow(nh,6.);c=mix(c,vec3(.93),smoothstep(.72,.8,vK.y)*smoothstep(.45,.75,vK.w));c*=.75+.25*smoothstep(0.,.12,cen);c*=1.-.35*smoothstep(.8,1.,cen);}
+ else if(parte<4.5){float k=vK.x,sp=vK.y,fil=smoothstep(.26,.04,k);
+  c=mix(vec3(.60,.59,.65),vec3(.84,.83,.90),k);c=mix(c,vec3(.20,.18,.23),fil*.85);c=mix(c,vec3(.14,.40,.29),smoothstep(.22,.0,sp)*.6);
+  al=mix(.36*pow(1.-k,.8),.74,fil)*smoothstep(1.,.80,sp)*smoothstep(0.,.03,k);al=max(al,.55*smoothstep(.12,.0,sp)*(1.-k));}
+ else{float t=vK.x,sp=vK.y;c=vec3(.70,.68,.75);
+  al=.30*exp(-t*t*3.6)*(1.-smoothstep(.55,1.,t))*smoothstep(.02,.30,sp)*(1.-smoothstep(.55,1.,sp));}
+ float d=dot(n,uLuz),dif=max(0.,(d+.45)/1.45);vec3 col=c*(vec3(.44,.40,.46)*(.72+.28*n.y)+dif*vec3(1.,.95,.90)*.95)+bri+pow(1.-max(dot(n,v),0.),3.)*c*.35;
+ // Rebote rosado de las flores en pecho y panza
+ if(parte<3.5&&(parte<1.5||parte>2.5))col+=(c*.75+.06)*vec3(1.,.40,.56)*smoothstep(.35,-.8,n.y)*.42;
+ if(parte>4.5)col=c*vec3(.80,.77,.80);
+ else if(parte>3.5)col=mix(col,c*.95,.45);
+ o=vec4(col*al,al);}`);
+// Polen y pétalos sueltos
+const chispas=prog(`layout(location=0) in vec4 aP;layout(location=1) in vec4 aK;uniform mat4 uVP;uniform float uE;out vec4 vK;void main(){vK=aK;gl_Position=uVP*vec4(aP.xyz,1.);gl_PointSize=clamp(aP.w*uE/gl_Position.w,2.,220.);}`,
+`in vec4 vK;uniform vec2 uTam;uniform highp sampler2D uProf;out vec4 o;
+void main(){if(gl_FragCoord.z>texture(uProf,gl_FragCoord.xy/uTam).r+.0008)discard;
+ vec2 p=gl_PointCoord*2.-1.;float t=vK.x,a=vK.y;vec3 c;
+ if(t<.5){float d=length(p),l=exp(-d*d*5.)*.55+smoothstep(.34,.12,d);float nu=smoothstep(.36,.14,d);c=mix(mix(vec3(1.,.66,.20),vec3(1.,.58,.74),vK.z),vec3(1.,.93,.74),nu*.75);l*=a*smoothstep(1.,.7,d);o=vec4(c*l,a*(nu*.85+exp(-d*d*5.)*.22)*smoothstep(1.,.7,d));return;}
+ // Pétalo: gota ancha con la punta clara y un doblez suave; vK.z lo gira y vK.w lo muestra de canto
+ float co=cos(vK.z),si=sin(vK.z);p=vec2(p.x*co-p.y*si,p.x*si+p.y*co);p.x/=vK.w;
+ float y=(p.y+.86)/1.72;if(y<0.||y>1.)discard;float an=.62*pow(sin(3.1416*pow(y,.72)),.8)*(1.-.10*exp(-p.x*p.x*30.)*smoothstep(.8,1.,y));
+ float m=smoothstep(0.,.09,an-abs(p.x))*smoothstep(1.,.95,y+.10*exp(-p.x*p.x*22.));if(m<.01)discard;
+ float u=p.x/max(an,.01);c=mix(vec3(.80,.27,.45),vec3(.98,.66,.76),smoothstep(0.,.75,y));c=mix(c,vec3(1.,.87,.90),smoothstep(.7,1.,y)*.6);
+ c*=.80+.22*smoothstep(-1.,.5,u)-.10*exp(-u*u*40.);c*=mix(.72,1.,vK.w);
+ float al=m*a;o=vec4(c*al,al);}`);
+const vaC=gl.createVertexArray(),vbC=gl.createBuffer(),VC=[];
+gl.bindVertexArray(vaC);gl.bindBuffer(gl.ARRAY_BUFFER,vbC);[0,1].forEach(i=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,4,gl.FLOAT,false,32,i*16);});gl.bindVertexArray(null);
+const fr=(a,b)=>{const x=sin(a*127.1+b*311.7)*43758.5453;return x-floor(x);};
+function calculaChispas(t){
+  VC.length=0;if(t<0)return;
+  // Polen: unas cuantas motas por sorbo, que flotan junto al pico
+  const te=t;paradas.forEach((x,i)=>{if(!x.come||x.a>VIVO||te<x.a||te>x.b+2.6)return;
+    for(let k=0;k<20;k++){const n0=x.a+.42+(x.b-x.a-1)*(floor(k/20*x.n)+fr(k,i)*.55)/x.n,ed=te-n0,vi=1.5+fr(k,i+9);if(ed<0||ed>vi)continue;
+      const g=x.flor(n0),h=ed/vi,a1=fr(k,i+3)*TAU,q=.05+.17*sqrt(h)*(.5+fr(k,i+5)),l=1.035+.09*h;
+      VC.push(g[0]*l+cos(a1+ed*.9)*q,g[1]*l+(fr(k,i+7)-.35)*.16+.11*ed+.02*sin(ed*4+k),g[2]*l+sin(a1+ed*.9)*q*.7+.05, .034+.03*fr(k,i+2), 0,ss(0,.18,h)*(1-ss(.5,1,h))*(.55+.25*sin(ed*9+k)),fr(k,i+4)>.55?1:0,0);}});
+  for(const [n0,x,y,z,r1,r2,r3,rastro] of polen){const ed=t-n0,vi=(rastro?1.8:1.3)+r1*1.5;if(ed<0||ed>vi)continue;
+    if(rastro){const h=ed/vi,a=r2*TAU;VC.push(x+.10*ed*cos(a)+.035*sin(ed*2.1+a),y-.05*ed-.055*ed*ed,z+.10*ed*sin(a),.04+.05*r3*r3,0,ss(0,.12,h)*(1-ss(.35,1,h))*(.8+.2*sin(ed*(4+3*r1)+a)),r1>.62?1:0,0);continue;}
+    const h=ed/vi,a=r2*TAU+ed*(r3-.5)*2.4,q=.012+.2*sqrt(h)*(.45+.55*r3),l=1.03+.10*h;
+    VC.push(x*l+cos(a)*q,y*l+sin(a*1.3)*q*.6+.10*ed*ed*.6+.03*ed,z*l+sin(a)*q*.6+.04,.03+.035*r1,0,ss(0,.1,h)*(1-ss(.45,1,h))*(.72+.22*sin(ed*8+r2*9)),r3>.5?1:0,0);}
+  // Pétalos sueltos: bajan despacio, meciéndose y girando, y se desvanecen antes de llegar al texto
+  for(const [n0,x,y,z,r1,r2,r3] of petalos){const ed=t-n0,vi=3.6+1.4*r1;if(ed<0||ed>vi)continue;const h=ed/vi,a=r2*TAU,la=r3>.5?1:-1,
+      q=rodea([x+la*(.16*ed+.13*sin(ed*1.9+a)-.13*sin(a)),y+.10*ss(0,.5,ed)-.30*ed-.05*sin(ed*3.8+a),z+.12*ed],.1*ss(0,.8,ed));
+    VC.push(...q,.17+.06*r1,1,ss(0,.08,h)*(1-ss(.62,1,h))*.95,a+la*(.9*ed+.5*sin(ed*1.9+a)),.35+.65*abs(cos(ed*1.5+a)));}
+}
+const sombraAve=prog(`layout(location=0) in vec3 aP;uniform mat4 uL;void main(){gl_Position=uL*vec4(aP,1.);}`,`void main(){}`);
+const sombra=prog(VUELO+`void main(){vec4 w=vuela();gl_Position=(w.w<0.||vG<.9)?vec4(2.,2.,2.,1.):uL*w;}`,`void main(){}`);
+// Letras de partículas: del colibrí a "Lucero", y de "Lucero" a "te amo"
+const letras=prog(`layout(location=0) in vec4 aQ;layout(location=1) in vec4 aR;layout(location=2) in vec3 aK;uniform mat4 uVP;uniform float uZ,uAs;out vec3 vK;
+`+RUTA+`
+void main(){float s=aR.z,s2=fract(s*57.3),s3=fract(s*131.7);
+ float b=${f1(T_NOMBRE)}+${f1(PASADA)}*aR.x+s*.45,g=clamp((uT-b)/(1.9+s2*.9),0.,1.);
+ vec4 c=uVP*vec4(ruta(b),1.);vec2 ini=c.xy/c.w+(vec2(s2,s3)-.5)*vec2(.2*uAs,.09);
+ float e=smoothstep(.18,1.,g);vec2 p=mix(ini,aQ.xy,e)+sin(g*3.1416)*vec2(sin(s2*40.+g*6.)*.07*uAs,(s3-.6)*.12);
+ float b2=${f1(T_AMO)}+${f1(PASADA)}*aR.x+s*.5,g2=clamp((uT-b2)/(2.5+s2*1.1),0.,1.),e2=g2*g2*g2*(g2*(g2*6.-15.)+10.);
+ float ar=sin(g2*3.1416);p=mix(p,aQ.zw,e2)+ar*vec2(((s2-.5)*.9+sin(g2*8.+s*30.)*.1)*uAs,((s3-.25)*.42+cos(g2*7.+s2*30.)*.05));
+ vK=mix(mix(vec3(.93,.28,.52),vec3(1.,.84,.9),aR.y),aK,smoothstep(.5,.9,g2));vK=mix(vK,vec3(1.,.9,.82),.45*max(sin(g*3.1416),ar));
+ gl_Position=g<=.1?vec4(2.,2.,2.,1.):vec4(p,0.,1.);gl_PointSize=uZ*mix(1.,.62,max(ar,sin(g*3.1416)));}`,
+`in vec3 vK;out vec4 o;void main(){o=vec4(vK,1.);}`);
+const mosaico=prog(`void main(){vec2 p=vec2(gl_VertexID&1,gl_VertexID>>1)*4.-1.;gl_Position=vec4(p,0.,1.);}`,
+`uniform sampler2D uE;uniform vec2 uCel,uRej,uTam;uniform float uT,uLod,uPx,uChispa;out vec4 o;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float h2(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+float nube(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1.,0.)),f.x),mix(h2(i+vec2(0.,1.)),h2(i+vec2(1.,1.)),f.x),f.y);}
+// Una capa de estrellas: tamaño de celda, cuántas hay, radio y brillo; cruz solo en las más grandes
+vec3 capa(vec2 p,float cel,float hay,float rad,float bri,float sem,float cruz){vec2 id=floor(p/cel),f=(fract(p/cel)-.5)*cel;float a=h2(id+sem);if(a>hay)return vec3(0.);
+ vec2 c=(vec2(h2(id+sem+17.3),h2(id+sem+41.7))-.5)*cel*.7,d=f-c;float b=h2(id+sem+5.1),z=h2(id+sem+71.9),r=rad*(.65+.7*b),l=length(d);
+ float tit=z>.55?.62+.38*sin(uT*(.35+.6*b)+z*60.):1.;float v=exp(-l*l/(r*r))*(.35+.65*b);
+ if(cruz>0.){float ds=.5+.5*sin(uT*(.28+.25*b)+z*40.);ds*=ds;v+=exp(-l*l/(r*r*14.))*.10+ds*.34*(exp(-abs(d.y)/.45-abs(d.x)/5.5)+exp(-abs(d.x)/.45-abs(d.y)/5.5));}
+ return mix(vec3(.72,.80,1.),vec3(1.,.86,.88),h2(id+sem+9.7))*v*tit*bri*1.25;}
+// Luna lejana: esfera con sombra curva, velada por nubes finas que pasan despacio y se iluminan con ella
+float bruma(vec2 p){return nube(p)*.52+nube(p*2.1+7.3)*.27+nube(p*4.3+2.9)*.14+nube(p*8.7+5.1)*.07;}
+vec3 luna(vec2 px,vec3 c){float R=min(uTam.x,uTam.y*.62)*.037;
+ vec2 cen=uTam*vec2(.27,.935)+R*vec2(.22*sin(uT*.035),.14*sin(uT*.027+1.)),d=(px-cen)/R;float l=length(d);if(l>26.)return c;
+ float resp=1.+.05*sin(uT*.31)+.03*sin(uT*.53+2.);
+ vec2 w=d*vec2(.16,.30);float nb=bruma(w+vec2(uT*.020,uT*.004)+.35*bruma(w*1.4-vec2(uT*.011,0.))),n2=bruma(w*1.9+vec2(uT*.034,4.));
+ float velo=smoothstep(.44,.78,nb)*.75+smoothstep(.5,.85,n2)*.25;
+ // Resplandor irregular: la luz se riega en la bruma, no es un aro parejo
+ float e=max(length(d+vec2(.22,-.08))-.8,0.),glo=.30*exp(-e*1.25)+.085*exp(-e*.42)+.030*exp(-e*.15);
+ c*=1.-min(.75,glo*3.);c+=resp*glo*(.62+.85*velo)*mix(vec3(.60,.68,1.),vec3(1.,.90,.80),exp(-e*.9));
+ if(l<1.12){float z=sqrt(max(0.,1.-l*l));vec3 n=vec3(d,z);vec2 q=d/(.62+.62*z);float gi=.35;q=mat2(cos(gi),-sin(gi),sin(gi),cos(gi))*q;
+  float mar=smoothstep(.40,.72,nube(q*1.6+vec2(4.3,1.7))*.7+nube(q*3.7+8.)*.3),gr=nube(q*8.+21.);
+  // Relieve suave cerca de la línea de sombra
+  vec3 L=normalize(vec3(-.70,.30,.60));float re=(nube(q*5.+3.)-nube(q*5.+3.+L.xy*.25)),nl=dot(n,L);
+  float luz=smoothstep(-.06,.34,nl+re*.20)*(.74+.26*smoothstep(0.,.9,nl));
+  vec3 s=mix(vec3(1.,.96,.88),vec3(.66,.67,.74),mar*.85)*(.93+.12*gr)*1.04;
+  // El lado oscuro no es gris: se funde con el cielo, con un reflejo apenas visible
+  vec3 osc=c*.80+vec3(.012,.014,.024)*(1.-mar*.5);
+  s=mix(osc,s,luz)+vec3(1.,.90,.78)*.05*resp*exp(-max(0.,-nl)*3.);
+  s=mix(s,c+vec3(.42,.45,.56)*(.12+.60*luz),velo*.62);
+  c=mix(c,s,smoothstep(1.06,.93,l));}
+ return c;}
+vec3 cielo(vec2 px){vec2 p=px/uPx,q=px/uTam;vec3 c=mix(vec3(.020,.014,.034),vec3(.007,.010,.030),smoothstep(0.,.9,q.y));
+ float n=nube(p/150.+3.)*.6+nube(p/62.+9.)*.4,ban=exp(-pow((q.x-.5)*.9+(q.y-.62)*1.1,2.)*7.);c+=vec3(.013,.012,.030)*ban*n*1.3;
+ c+=capa(p,17.,.42,.55,.26,1.,0.)*(.6+.6*ban)+capa(p,37.,.42,.80,.40,27.,0.)+capa(p,83.,.40,1.10,.52,53.,0.)+capa(p,171.,.34,1.25,.62,91.,1.);
+ c=luna(px,c);
+ return c+(h2(px)-.5)/255.;}
+void main(){vec2 g=gl_FragCoord.xy/uCel;float f=floor(g.y);g.x+=mod(f,2.)*.5;vec2 id=floor(g),q=fract(g);
+ vec2 uv=(id+vec2(.5-mod(f,2.)*.5,.5))/uRej;
+ vec4 e=textureLod(uE,uv,uLod);float hay=smoothstep(.02,.5,e.a);vec3 c=e.rgb/max(e.a,.02);
+ vec3 ha=textureLod(uE,uv,5.).rgb*.1;
+ float r=h(id+3.1),r2=h(id+17.7);
+ c=clamp(c,0.,1.)*(.95+.1*r2);
+ vec2 px=q*uCel,m=min(px,uCel-px);float j=smoothstep(.1,1.2,m.x)*smoothstep(.1,1.2,m.y);
+ float rel=1.+.12*smoothstep(.55,1.,q.y)-.12*smoothstep(.45,0.,q.y);
+ float lum=dot(c,vec3(.3,.59,.11)),tw=pow(max(0.,sin(uT*(1.2+2.*r)+r2*40.)),24.)*step(.965,r)*smoothstep(.45,.8,lum)*uChispa;
+ c=c*1.1*rel+tw*.45;c*=mix(.68,1.,j);
+ vec3 fondo=cielo(gl_FragCoord.xy)*(1.-hay)+ha;
+ o=vec4(mix(fondo,c,hay),1.);}`);
+const sube=M=>{const a=gl.createVertexArray(),q=M.n/4,I=new Uint32Array(q*6);
+  for(let k=0;k<q;k++){const b=k*4,o=k*6;I[o]=b;I[o+1]=b+1;I[o+2]=b+2;I[o+3]=b+1;I[o+4]=b+3;I[o+5]=b+2;}
+  gl.bindVertexArray(a);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,M.u8.subarray(0,M.n*BYTES),gl.STATIC_DRAW);
+  [[3,gl.FLOAT,false,0],[3,gl.FLOAT,false,12],[3,gl.BYTE,true,24],[3,gl.UNSIGNED_BYTE,true,28],[1,gl.FLOAT,false,32],[4,gl.UNSIGNED_BYTE,true,36]].forEach(([n,t,z,o],i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,t,z,BYTES,o);});
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,I,gl.STATIC_DRAW);
+  const r={a,n:I.length};M.f=M.i8=M.u8=null;return r;};
+window.particulas=ramo.n/4;
+const gRamo=sube(ramo),gPolvo=sube(polvo),vacio=gl.createVertexArray();
+
+const mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++){let s=0;for(let k=0;k<4;k++)s+=a[k*4+r]*b[c*4+k];o[c*4+r]=s;}return o;};
+const mueve=(x,y,z)=>[1,0,0,0,0,1,0,0,0,0,1,0,x,y,z,1];
+const rotY=a=>[cos(a),0,-sin(a),0,0,1,0,0,sin(a),0,cos(a),0,0,0,0,1];
+const rotX=a=>[1,0,0,0,0,cos(a),sin(a),0,0,-sin(a),cos(a),0,0,0,0,1];
+const rotZ=a=>[cos(a),sin(a),0,0,-sin(a),cos(a),0,0,0,0,1,0,0,0,0,1];
+const escala=(x,y,z)=>[x,0,0,0,0,y,0,0,0,0,z,0,0,0,0,1];
+const mira=(e,t)=>{const z=norm([e[0]-t[0],e[1]-t[1],e[2]-t[2]]),x=norm(cruz([0,1,0],z)),y=cruz(z,x);return [x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-punto(x,e),-punto(y,e),-punto(z,e),1];};
+const TAN=.27,LEJOS_ALT=.36;
+const persp=(asp,sy,n=1,f=60)=>[1/(TAN*asp),0,0,0,0,1/TAN,0,0,0,-sy,(n+f)/(n-f),-1,0,0,2*n*f/(n-f),0];
+const LUZ=norm([-.5,.95,.95]),R=3.9;
+const matLuz=mul([1/R,0,0,0,0,1/R,0,0,0,0,-1/9,0,0,0,-1,1],mira([LUZ[0]*9,LUZ[1]*9-.4,LUZ[2]*9],[0,-.4,0]));
+
+const calma=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const texR=gl.createTexture();
+const S=1024,texS=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,texS);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,S,S);
+gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE);
+for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.LINEAR);
+for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);
+const fbS=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,fbS);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,texS,0);gl.drawBuffers([gl.NONE]);
+const fbE=gl.createFramebuffer(),piso=.22;let calidad=4,texE,rbE,cw,ch,cols,filas,W,H,lejos=18,nLet=0;
+const vaL=gl.createVertexArray(),vbL=gl.createBuffer(),letra=document.createElement('canvas');
+function corazon(x,cx,cy,s,g){x.save();x.translate(cx,cy);x.rotate(g);x.scale(s,s);x.beginPath();x.moveTo(0,.42);x.bezierCurveTo(-.75,-.08,-.45,-.62,0,-.24);x.bezierCurveTo(.45,-.62,.75,-.08,0,.42);x.fill();x.restore();}
+// Devuelve las celdas del mosaico que ocupa un texto, de izquierda a derecha
+function celdas(cual){
+  const c=floor(cols),f=floor(filas*piso);letra.width=c*3;letra.height=f*3;const x=letra.getContext('2d',{willReadFrequently:true}),alto=H*piso;
+  x.setTransform(letra.width/W,0,0,letra.height/alto,0,0);x.textBaseline='middle';x.fillStyle='#fff';
+  const fuente=s=>`700 ${s}px "Oleo Script",cursive`;let t=alto*.72;x.font=fuente(t);
+  const corz=cual?1.02:0,ancho=()=>x.measureText(cual?TEXTO_2:TEXTO_1).width+corz*t;
+  t*=min(1,W*(cual?.86:.76)/ancho());x.font=fuente(t);const x0=(W-ancho())/2,y0=alto*.52;
+  x.fillText(cual?TEXTO_2:TEXTO_1,x0,y0);
+  if(cual){const xc=x0+ancho()-corz*t;x.fillStyle='#f00';corazon(x,xc+.44*t,y0+.08*t,.56*t,-.16);corazon(x,xc+.82*t,y0-.2*t,.36*t,.2);}
+  const d=x.getImageData(0,0,letra.width,letra.height).data,L=[];
+  for(let j=0;j<f;j++){const fila=f-1-j,des=fila%2?0:.5;for(let i=0;i<c;i++){
+    const px=clamp(Math.round((i+des)*3),0,letra.width-1),k=((j*3+1)*letra.width+px)*4;
+    if(d[k+3]>110)L.push([(i+des)/cols*2-1,(fila+.5)/filas*2-1,(i+des)/cols,1-j/f,d[k+1]<128]);}}
+  return L.sort((a,b)=>a[0]-b[0]);
+}
+function medidas(){
+  const dpr=min(3,devicePixelRatio||1),cw0=lienzo.clientWidth,ch0=lienzo.clientHeight;if(!cw0||!ch0)return;
+  lienzo.width=W=Math.round(cw0*dpr);lienzo.height=H=Math.round(ch0*dpr);
+  const cel=clamp(min(cw0/165,ch0/250),2.2,6);
+  cw=max(3,Math.round(cel*dpr));ch=max(2,Math.round(cw*.7));cols=W/cw;filas=H/ch;
+  const ew=Math.round(cols*calidad),eh=Math.round(filas*calidad),asp=W/H;
+  gl.deleteTexture(texE);gl.deleteTexture(rbE);
+  texE=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,texE);gl.texStorage2D(gl.TEXTURE_2D,7,gl.RGBA8,ew,eh);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+  for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);
+  rbE=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,rbE);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,ew,eh);
+  for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST);
+  for(const k of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,fbE);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,texE,0);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,rbE,0);
+  fbE.w=ew;fbE.h=eh;
+  lejos=max(5.7/(2*TAN*(1-piso-.03)),4.65/(2*TAN*asp));
+  // Punto del espacio, justo encima del texto, por donde pasa el colibrí
+  const D=lejos-1.5,sy=piso*.95,yv=((-1+piso*1.45)-sy)*TAN*D,ca=cos(LEJOS_ALT),sa=sin(LEJOS_ALT);
+  N4=[0,-.5+lejos*sa-sa*D+ca*yv,lejos*ca-ca*D-sa*yv,D*TAN*asp*.72];
+  const A=celdas(0),B=celdas(1);if(!A.length||!B.length)return;
+  N4[3]=D*TAN*asp*min(.76,max(-A[0][0],-B[0][0])*1.06);
+  hazRuta(calma);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,texR);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA32F,256,tabla.length/1024,0,gl.RGBA,gl.FLOAT,tabla);
+  for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST);gl.activeTexture(gl.TEXTURE0);
+  const n=nLet=max(A.length,B.length),v=new Float32Array(n*11);
+  for(let i=0;i<n;i++){const a=A[floor(i*A.length/n)],b=B[floor(i*B.length/n)];
+    const kc=b[4]?mix3(hex(0xff2f6d),hex(0xff86ac),b[3]):mix3(hex(0xf0568c),hex(0xffdbe6),b[3]);
+    v.set([a[0],a[1],b[0],b[1],a[2],a[3],(i*.61803)%1,0,...kc],i*11);}
+  gl.bindVertexArray(vaL);gl.bindBuffer(gl.ARRAY_BUFFER,vbL);gl.bufferData(gl.ARRAY_BUFFER,v,gl.STATIC_DRAW);
+  [[4,0],[4,16],[3,32]].forEach(([m,o],i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,m,gl.FLOAT,false,44,o);});
+}
+
+// ---------- Cámara y dedo ----------
+let giro=0,vel=0,inclina=0,acerca=0,dedos=new Map(),pinza=0;
+lienzo.addEventListener('pointerdown',e=>{dedos.set(e.pointerId,[e.clientX,e.clientY]);try{lienzo.setPointerCapture(e.pointerId);}catch{}pinza=0;});
+lienzo.addEventListener('pointermove',e=>{const a=dedos.get(e.pointerId);if(!a)return;
+  if(dedos.size===1){vel=(e.clientX-a[0])*.008;giro+=vel;inclina=clamp(inclina+(e.clientY-a[1])*.005,-.35,.85);}
+  dedos.set(e.pointerId,[e.clientX,e.clientY]);
+  if(dedos.size===2){const [p,q]=[...dedos.values()],d=Math.hypot(p[0]-q[0],p[1]-q[1]);if(pinza)acerca=clamp(acerca+(d-pinza)*.004,-.3,1);pinza=d;}});
+for(const k of['pointerup','pointercancel'])lienzo.addEventListener(k,e=>{dedos.delete(e.pointerId);pinza=0;});
+lienzo.addEventListener('wheel',e=>{e.preventDefault();acerca=clamp(acerca-e.deltaY*.0012,-.3,1);},{passive:false});
+
+const vaA=gl.createVertexArray(),vbA=gl.createBuffer(),ibA=gl.createBuffer();let iaLista=false,paso=.016;
+gl.bindVertexArray(vaA);gl.bindBuffer(gl.ARRAY_BUFFER,vbA);[[3,0],[3,12],[4,24]].forEach(([n,o],i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,40,o);});gl.bindVertexArray(null);
+let turno=0;
+function pinta(t,fase,g,entera=true){ // t: segundos desde que se abrió (negativo = cerrado)
+  FASE=fase;const T=t+fase,asp=W/H,c=t>36&&!calma?(t-36)%22:0,zo=clamp(ss(1,7,c)*(1-ss(12,18.5,c))+acerca);
+  const alt=clamp(mix(LEJOS_ALT,.74,zo)+inclina,-.05,1.35),dist=mix(lejos,min(lejos*.52,9.5),zo)*(acerca<0?1-acerca:1),bl=[0,mix(-.5,.92,zo),0];
+  const ojo=[0,bl[1]+dist*sin(alt),dist*cos(alt)],VP=mul(persp(asp,piso*.95),mira(ojo,bl)),M=rotY(g);
+  // Colibrí: avanza su simulación hasta este instante
+  LIMX=clamp(TAN*asp*(dist-1.6)-.38,.45,1);avanzaV(t,g,calma?0:.3);
+  if(entera||!AVE.p){sigue(AVE,t-2,0,true);for(let k=0;k<240;k++)sigue(AVE,t-2+k/120,1/120);sigue(AVE,t,1/500);}
+  else{const n=max(1,Math.ceil(paso/.009));for(let k=1;k<=n;k++)sigue(AVE,t-paso+paso*k/n,paso/n);}
+  dibujaAve(AVE);window.tAve=t;window.dondeAve=(()=>{const q=[...AVE.p,1],o=[0,1,3].map(i=>VP[i]*q[0]+VP[4+i]*q[1]+VP[8+i]*q[2]+VP[12+i]);return [(o[0]/o[2]*.5+.5)*W,(.5-o[1]/o[2]*.5)*H];})();gl.bindVertexArray(vaA);gl.bindBuffer(gl.ARRAY_BUFFER,vbA);
+  if(!iaLista){iaLista=true;gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ibA);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(IA),gl.STATIC_DRAW);}
+  gl.bufferData(gl.ARRAY_BUFFER,VA.subarray(0,nA*10),gl.DYNAMIC_DRAW);
+  const objetos=[[gRamo,M,1,1],[gPolvo,MUNDO4,2,1]];
+  const dibuja=(pr,som)=>{const u=pr.u;gl.uniform1f(u.uT,t);gl.uniform1f(u.uF,fase);gl.uniform1f(u.uV,calma?0:1);gl.uniformMatrix4fv(u.uL,false,matLuz);
+    gl.uniform1i(u.uRuta,2);
+    for(const [o,m,modo,alfa] of objetos){if((modo===1&&t<0)||(som&&(modo===2||alfa>2)))continue;if(!som)gl.uniform1f(u.uAlfa,alfa);gl.uniformMatrix4fv(u.uM,false,m);gl.uniform1i(u.uModo,modo);if(!som)gl.uniform1f(u.uPiso,modo===1?piso*fbE.h:-9);
+      gl.depthMask(modo!==2);gl.bindVertexArray(o.a);gl.drawElements(gl.TRIANGLES,o.n,gl.UNSIGNED_INT,0);gl.depthMask(true);}};
+  gl.enable(gl.DEPTH_TEST);
+  if(sombra&&(entera||turno++%(calidad<4?4:2)===0)){gl.bindFramebuffer(gl.FRAMEBUFFER,fbS);gl.viewport(0,0,S,S);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(sombra.p);dibuja(sombra,true);if(sombraAve){gl.useProgram(sombraAve.p);gl.uniformMatrix4fv(sombraAve.u.uL,false,matLuz);gl.bindVertexArray(vaA);gl.drawElements(gl.TRIANGLES,opacos,gl.UNSIGNED_SHORT,0);}}
+  gl.bindFramebuffer(gl.FRAMEBUFFER,fbE);gl.viewport(0,0,fbE.w,fbE.h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  if(escena){gl.useProgram(escena.p);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,texS);gl.uniform1i(escena.u.uSm,0);
+  gl.uniformMatrix4fv(escena.u.uVP,false,VP);gl.uniform3fv(escena.u.uOjo,ojo);gl.uniform3fv(escena.u.uLuz,LUZ);dibuja(escena,false);}
+  gl.disable(gl.DEPTH_TEST);
+  if(t>T_NOMBRE&&nLet){const u=letras.u;gl.useProgram(letras.p);gl.uniform1f(u.uT,t);gl.uniform1f(u.uF,fase);gl.uniform1i(u.uRuta,2);gl.uniformMatrix4fv(u.uVP,false,VP);gl.uniform1f(u.uZ,calidad*1.25);gl.uniform1f(u.uAs,min(1,.5/asp));gl.bindVertexArray(vaL);gl.drawArrays(gl.POINTS,0,nLet);}
+  gl.bindTexture(gl.TEXTURE_2D,texE);gl.generateMipmap(gl.TEXTURE_2D);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.useProgram(mosaico.p);gl.bindVertexArray(vacio);
+  const u=mosaico.u;gl.uniform1i(u.uE,0);gl.uniform2f(u.uCel,cw,ch);gl.uniform2f(u.uRej,cols,filas);gl.uniform1f(u.uT,T);gl.uniform2f(u.uTam,W,H);gl.uniform1f(u.uPx,W/lienzo.clientWidth);gl.uniform1f(u.uChispa,1-ss(VIVO-1,VIVO+1,t));gl.uniform1f(u.uLod,max(0,Math.log2(calidad)-.5));
+  gl.drawArrays(gl.TRIANGLES,0,3);
+  // El colibrí va nítido, por encima del mosaico, y se esconde detrás de las flores cuando toca
+  if(plumas){const u=plumas.u;gl.useProgram(plumas.p);gl.bindTexture(gl.TEXTURE_2D,rbE);gl.uniform1i(u.uProf,0);gl.uniform2f(u.uTam,W,H);gl.uniformMatrix4fv(u.uVP,false,VP);gl.uniform3fv(u.uOjo,ojo);gl.uniform3fv(u.uLuz,LUZ);
+    gl.bindVertexArray(vaA);gl.enable(gl.DEPTH_TEST);gl.clear(gl.DEPTH_BUFFER_BIT);gl.drawElements(gl.TRIANGLES,opacos,gl.UNSIGNED_SHORT,0);
+    gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.drawElements(gl.TRIANGLES,IA.length-opacos,gl.UNSIGNED_SHORT,opacos*2);gl.depthMask(true);gl.disable(gl.BLEND);gl.disable(gl.DEPTH_TEST);}
+  calculaChispas(t);
+  if(chispas&&VC.length){const u=chispas.u;gl.useProgram(chispas.p);gl.uniform1i(u.uProf,0);gl.bindTexture(gl.TEXTURE_2D,rbE);gl.uniform2f(u.uTam,W,H);gl.uniform1f(u.uE,H/(2*TAN));gl.uniformMatrix4fv(u.uVP,false,VP);
+    gl.bindVertexArray(vaC);gl.bindBuffer(gl.ARRAY_BUFFER,vbC);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(VC),gl.DYNAMIC_DRAW);gl.enable(gl.DEPTH_TEST);gl.depthMask(false);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+    gl.drawArrays(gl.POINTS,0,VC.length/8);gl.depthMask(true);gl.disable(gl.BLEND);gl.disable(gl.DEPTH_TEST);}
+}
+const MUNDO4=[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1];
+let lentos=0,cuenta=0,reloj=0,inicio=-1,antes=0;
+function cuadro(ms){
+  const dt=min(.05,(ms-antes)/1000||0);
+  // Si el teléfono va lento, baja un poco el detalle interno por su cuenta
+  const real=ms-antes;antes=ms;reloj+=dt;paso=dt;if(inicio>=0&&real<400){lentos+=real;if(++cuenta===50){if(lentos/50>30&&calidad>2){calidad-=.75;medidas();}lentos=cuenta=0;}}
+  if(!dedos.size){giro+=vel+(calma||inicio<0?0:dt*.3);vel*=.94;inclina*=1-dt*.25;if(acerca<0)acerca*=1-dt;}
+  if(inicio<0)pinta(-500,reloj+500,giro,false);else pinta(reloj-inicio,inicio,giro,false);
+  if(!window.quieto)requestAnimationFrame(cuadro);
+}
+medidas();addEventListener('resize',medidas);
+document.fonts?.load('700 40px "Oleo Script"',TEXTO_1+TEXTO_2).then(medidas,()=>{});
+lienzo.addEventListener('webglcontextlost',()=>location.reload());
+requestAnimationFrame(cuadro);
+window.ramoPrueba=pinta;window.ramoVisitas=()=>paradas.filter(x=>x.come).map(x=>[x.a,x.b,x.n]);
+window.ramoError=()=>{const b=bebiendo(window.tAve);if(!b)return null;const g=b.G,q=VA.subarray(puntaIdx*10,puntaIdx*10+3);return Math.hypot(q[0]-g[0],q[1]-g[1],q[2]-g[2]);};
+
+// ---------- Abrir y música ----------
+const marca=()=>son.classList.toggle('mudo',audio.paused);
+abrir.addEventListener('click',()=>{if(inicio>=0)return;inicio=reloj;abrir.classList.add('fuera');abrir.disabled=true;son.classList.add('ver');audio.play().then(marca,marca);});
+son.addEventListener('click',()=>{audio.paused?audio.play().then(marca,marca):audio.pause();});
+audio.addEventListener('pause',marca);audio.addEventListener('play',marca);
+}
+}
+</script>
+</body>
+</html>
